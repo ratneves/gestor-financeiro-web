@@ -1,24 +1,12 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="/">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Assistente Pessoal — plataforma de gestão financeira pessoal.">
+  <meta name="theme-color" content="#002A54">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
@@ -29,18 +17,123 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
+  <!-- Start fetching the app code in parallel with engine bootstrap. -->
+  <link rel="preload" href="main.dart.js" as="script">
+
   <title>Assistente Pessoal</title>
   <link rel="manifest" href="manifest.json">
+
+  <style>
+    /* Instant branded splash, painted before any JS/wasm loads, so the
+       first visit shows the app's identity immediately instead of a blank
+       white page while the Flutter engine and CanvasKit download. Removed
+       on the engine's `flutter-first-frame` event (see below). */
+    html, body { margin: 0; padding: 0; height: 100%; background: #002A54; }
+    #app-splash {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      background: #002A54;
+      color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      opacity: 1;
+      transition: opacity 320ms ease;
+      z-index: 2147483647;
+    }
+    #app-splash.app-splash--gone { opacity: 0; }
+    #app-splash img {
+      width: 88px;
+      height: 88px;
+      border-radius: 20px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+    }
+    #app-splash .app-splash__name {
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+      opacity: 0.95;
+    }
+    #app-splash .app-splash__bar {
+      width: 132px;
+      height: 3px;
+      border-radius: 3px;
+      background: rgba(255, 255, 255, 0.18);
+      overflow: hidden;
+    }
+    #app-splash .app-splash__bar::after {
+      content: "";
+      display: block;
+      width: 40%;
+      height: 100%;
+      border-radius: 3px;
+      background: #ffffff;
+      animation: app-splash-slide 1.1s ease-in-out infinite;
+    }
+    @keyframes app-splash-slide {
+      0%   { transform: translateX(-100%); }
+      100% { transform: translateX(330%); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #app-splash .app-splash__bar::after { animation: none; width: 100%; opacity: 0.6; }
+      #app-splash { transition: none; }
+    }
+  </style>
 </head>
 <body>
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
+  <div id="app-splash" role="status" aria-label="A carregar a aplicação">
+    <img src="icons/Icon-192.png" alt="" />
+    <div class="app-splash__name">Assistente Pessoal</div>
+    <div class="app-splash__bar"></div>
+  </div>
 
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
+  <script>
+    // Remove the splash once Flutter paints its first frame. Fall back to a
+    // DOM watcher (in case the event fired before this listener attached) and
+    // a hard timeout, so a slow or failed boot never traps the user behind it.
+    (function () {
+      var removed = false;
+      function hideSplash() {
+        if (removed) return;
+        removed = true;
+        var el = document.getElementById('app-splash');
+        if (!el) return;
+        el.classList.add('app-splash--gone');
+        setTimeout(function () { if (el && el.parentNode) el.parentNode.removeChild(el); }, 360);
+      }
+      window.addEventListener('flutter-first-frame', hideSplash);
+
+      // Register Flutter's service worker for app-shell caching: repeat
+      // visits load the engine, CanvasKit and app code from cache (instant,
+      // offline-capable). Flutter's own loader no longer registers it on a
+      // first visit, so we do it here — after the first frame, to keep it off
+      // the initial-load critical path. No `?v=` needed: the generated file's
+      // bytes change each build (resource hashes inside), so it self-updates.
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('flutter-first-frame', function () {
+          navigator.serviceWorker.register('flutter_service_worker.js?v=4275438912') /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */.catch(function (e) {
+            console.warn('Service worker registration failed:', e);
+          });
+        });
+      }
+      if (document.querySelector('flutter-view, flt-glass-pane')) {
+        hideSplash();
+      } else {
+        var obs = new MutationObserver(function () {
+          if (document.querySelector('flutter-view, flt-glass-pane')) {
+            obs.disconnect();
+            hideSplash();
+          }
+        });
+        obs.observe(document.body, { childList: true, subtree: true });
+      }
+      setTimeout(hideSplash, 20000);
+    })();
+  </script>
+
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
