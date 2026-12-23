@@ -19,7 +19,7 @@ D(d){var x,w,v,u,t=this,s=null
 if(!t.d)return C.a4
 x=A.v(d).ax
 w=x.Q
-x=(w==null?x.y:w).bd(0.5)
+x=(w==null?x.y:w).bc(0.5)
 v=t.e
 if(v===$){u=D.eJ2[C.h.av(A.S(new A.A(Date.now(),0,!1)),8)]
 t.e!==$&&A.bJ()
@@ -71,4 +71,4 @@ var y={e:A.aB("P<q>"),p:A.aB("bF"),f:A.aB("~")};(function constants(){var x=a.ma
 D.Iq=new B.aNa(null)
 D.e6J=new A.az(C.w3,16,null,null,null)
 D.eJ2=x(["Toque longo num bot\xe3o da p\xe1gina inicial mostra a descri\xe7\xe3o e deixa fix\xe1-lo.","O bot\xe3o do olho esconde todos os valores quando est\xe1 em p\xfablico.","Defina um saldo m\xednimo em Est\xfadio 2 \u2192 Dia a dia e a aplica\xe7\xe3o avisa antes de o ultrapassar.","A pontua\xe7\xe3o de sa\xfade financeira (Est\xfadio \u2192 H\xe1bitos) diz o que mais a melhora.","Quanto mais categorias corrigir, melhor a aplica\xe7\xe3o classifica os pr\xf3ximos movimentos.","Crie uma regra para mandar parte de cada sal\xe1rio para um cofre sem pensar nisso.",'Se um m\xeas correr mal, veja "O que mudou desde o m\xeas passado" em Est\xfadio 3 \u2192 Intelig\xeancia.',"Reveja os seguros e as subscri\xe7\xf5es uma vez por ano: costumam subir sem aviso."],A.aB("P<f>"))})()};
-(a=>{a["1ToE8L9J5b2O1lC862HHAVrvCzo="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["0v5khGxrqXBN8cr0LGOgj/R1bBc="]=a.current})($__dart_deferred_initializers__);
