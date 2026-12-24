@@ -79651,7 +79651,7 @@ case 3:s="Bankintercard"
 break
 case 4:s="Universo"
 break
-case 5:s="Cetelem (Rp On)"
+case 5:s="Cetelem"
 break
 default:s=null}return s},
 pQ(a){var s=A.V(a," ",""),r=B.c.o5(s,".")
@@ -79667,7 +79667,7 @@ else s=!0
 if(s)return B.bwS
 if(B.c.u(r,"PER\xcdODO EXTRATO")&&B.c.u(r,"DETALHE DE MOVIMENTOS"))return B.bwT
 if(B.c.u(r,"RESUMO DA CONTA-CART\xc3O")||B.c.u(r,"BANKINTERCARD"))return B.bwV
-if(B.c.u(r,"RP ON")&&B.c.u(r,"FECHO EXTRATO ANTERIOR"))return B.bwX
+if(B.c.u(r,"FECHO EXTRATO ANTERIOR"))return B.bwX
 if(B.c.u(r,"UNIVERSO"))s=B.c.u(r,"SALDO EM D\xcdVIDA")||B.c.u(r,"FECHO DO EXTRATO")
 else s=!1
 if(s)return B.bwW
@@ -80028,7 +80028,7 @@ n=a7==null?a4:a7.b[1]
 m=A.al("(\\d{2})/(\\d{2})/(\\d{4})\\s+DEBITO DIRETO",!0,!1,!1,!1).bg(a5)
 l=A.al("DEBITO DIRETO\\s+(-?(?:\\d{1,3}(?:[. ]\\d{3})+|\\d+)[.,]\\d{2})",!0,!1,!1,!1).bg(a5)
 k=A.al("de\\s+\\d+\\s*\u20ac\\s+(-?(?:\\d{1,3}(?:[. ]\\d{3})+|\\d+)[.,]\\d{2})\\s*\u20ac\\s+(-?(?:\\d{1,3}(?:[. ]\\d{3})+|\\d+)[.,]\\d{2})\\s*\u20ac\\s+(-?(?:\\d{1,3}(?:[. ]\\d{3})+|\\d+)[.,]\\d{2})\\s*\u20ac",!0,!1,!1,!1).bg(a5)
-j=A.al("^(\\d{2})/(\\d{2})/(\\d{2})\\s+\\d{2}/\\d{2}/\\d{2}\\s+(.*?)\\s+(-?(?:\\d{1,3}(?:[. ]\\d{3})+|\\d+)[.,]\\d{2})\\s*\u20ac?$",!0,!1,!1,!1)
+j=A.al("^(\\d{2})/(\\d{2})/(\\d{2,4})\\s+\\d{2}/\\d{2}/\\d{2,4}\\s+(.*?)\\s+(-?(?:\\d{1,3}(?:[. ]\\d{3})+|\\d+)[.,]\\d{2})\\s*\u20ac?$",!0,!1,!1,!1)
 i=A.al("(\\s+(?:-|\u20ac|-?(?:\\d{1,3}(?:[. ]\\d{3})+|\\d+)[.,]\\d{2}))+\\s*$",!0,!1,!1,!1)
 h=A.a([],t.sp)
 for(a7=a8.length,g=a4,f=g,e=!1,d=0;d<a8.length;a8.length===a7||(0,A.t)(a8),++d){c=B.c.C(a8[d])
@@ -80053,8 +80053,8 @@ q.toString
 p=r[2]
 p.toString
 r=r[3]
-r.toString
-h.push(new A.wW(A.L(2000+A.b0(r,a4,a4),A.b0(p,a4,a4),A.b0(q,a4,a4),0,0,0,0),a0,a1))
+r=r.length>=4?A.b0(r,a4,a4):2000+A.b0(r,a4,a4)
+h.push(new A.wW(A.L(r,A.b0(p,a4,a4),A.b0(q,a4,a4),0,0,0,0),a0,a1))
 g=a}a7=k==null
 if(!a7){r=k.b[3]
 r.toString
