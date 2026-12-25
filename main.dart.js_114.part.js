@@ -1,20 +1,20 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-l_e(){return new B.a_6(null)},
+l_k(){return new B.a_6(null)},
 a_6:function a_6(d){this.a=d},
 bQg:function bQg(d,e){var _=this
 _.w=d
 _.x=e
 _.d=$
 _.c=_.a=null},
-eSQ:function eSQ(d,e,f){this.a=d
+eSR:function eSR(d,e,f){this.a=d
 this.b=e
 this.c=f},
-eST:function eST(d,e,f){this.a=d
+eSU:function eSU(d,e,f){this.a=d
 this.b=e
 this.c=f},
-eSR:function eSR(d){this.a=d},
-eSS:function eSS(){}},E,D,F
+eSS:function eSS(d){this.a=d},
+eST:function eST(){}},E,D,F
 J=c[1]
 A=c[0]
 C=c[2]
@@ -42,12 +42,12 @@ q=t.H("goals").au(0,"name, target_amount, current_amount, deadline").O("wallet_i
 x=4
 return A.e(A.b5(q.ak(q.al("deleted_at","is.null")),q.$ti.c).O("completed",!1).dCi(0,"deadline",!1),$async$rV)
 case 4:r=e
-if(u.c!=null)u.k(new B.eSQ(u,s,r))
+if(u.c!=null)u.k(new B.eSR(u,s,r))
 case 1:return A.k(v,w)}})
 return A.l($async$rV,w)},
 D(d){var x,w,v,u,t,s,r,q,p,o,n,m=this,l=null,k="current_amount",j="target_amount",i=new A.A(Date.now(),0,!1),h=A.aG(l,l,l,l,l,l,l,l,l,E.l7N),g=y.e,f=A.a([],g)
-for(x=m.w,w=x.length,v=0;v<x.length;x.length===w||(0,A.t)(x),++v)f.push(new A.cr(new B.eST(x[v],i,d),l))
-if(m.w.length===0)f.push(E.j0M)
+for(x=m.w,w=x.length,v=0;v<x.length;x.length===w||(0,A.t)(x),++v)f.push(new A.cr(new B.eSU(x[v],i,d),l))
+if(m.w.length===0)f.push(E.j0O)
 g=A.a([],g)
 for(x=m.x,w=x.length,v=0;v<x.length;x.length===w||(0,A.t)(x),++v){u=x[v]
 t=J.x(u)
@@ -70,42 +70,42 @@ if(t==null)t=0}t=o.m(t)}g.push(new F.fV(s,r,q,p+" de "+t,C.ai,l))}if(m.x.length=
 f.push(new D.bo("Metas","O que estamos a juntar",A.H(g,C.o,l,C.i,C.l,0,C.n),l,l))
 return A.aD(h,l,F.hK(f),l,l)}}
 var z=a.updateTypes(["bo(B)"])
-B.eSQ.prototype={
+B.eSR.prototype={
 $0(){var x=this.a
 x.w=D.bN(this.b)
 x.x=D.bN(this.c)},
 $S:0}
-B.eST.prototype={
-$1(d){var x,w,v,u=null,t="\u2022\u2022\u2022\u2022",s=this.a,r=J.x(s),q=D.bN(r.h(s,"finlab_allowance_entries")),p=new A.N(q,new B.eSR(this.b),A.T(q).j("N<1>")).I(0,0,new B.eSS(),y.b),o=D.a6(r.h(s,"monthly_amount")),n=o-p
+B.eSU.prototype={
+$1(d){var x,w,v,u=null,t="\u2022\u2022\u2022\u2022",s=this.a,r=J.x(s),q=D.bN(r.h(s,"finlab_allowance_entries")),p=new A.N(q,new B.eSS(this.b),A.T(q).j("N<1>")).I(0,0,new B.eST(),y.b),o=D.a6(r.h(s,"monthly_amount")),n=o-p
 s=A.d(r.h(s,"person"))
 r=$.bx()
 q=r.a?t:$.dE().m(D.a6(n))
 x=A.v(this.c).ok.c
 if(x==null)x=u
-else x=x.b7(n<0?C.aH:C.ai)
+else x=x.b7(n<0?C.aI:C.ai)
 x=A.b(q,u,u,u,u,u,x,u,u,u)
 q=Math.max(o,1)
 w=r.a?t:$.dE().m(D.a6(p))
 r=r.a?t:$.aC().m(D.a6(o))
-v=n<0?C.aH:u
+v=n<0?C.aI:u
 return new D.bo(s,"A tua mesada deste m\xeas",A.H(A.a([x,E.kE2,C.q,new F.fV("Gasto",p,q,w+" de "+r,v,u)],y.e),C.t,u,C.i,C.l,0,C.n),u,u)},
 $S:z+0}
-B.eSR.prototype={
+B.eSS.prototype={
 $1(d){var x=A.ba(A.d(J.o(d,"entry_date"))),w=this.a
 return A.u(x)===A.u(w)&&A.z(x)===A.z(w)},
 $S:2}
-B.eSS.prototype={
+B.eST.prototype={
 $2(d,e){return d+D.a6(J.o(e,"amount"))},
 $S:12};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.a_6,A.tO)
+x(B.a_6,A.tP)
 x(B.bQg,A.uA)
-x(B.eSQ,A.oY)
-w(A.mM,[B.eST,B.eSR])
-x(B.eSS,A.qM)})()
+x(B.eSR,A.oY)
+w(A.mM,[B.eSU,B.eSS])
+x(B.eST,A.qM)})()
 A.pm(b.typeUniverse,JSON.parse('{"a_6":{"U":[],"q":[],"w":[]},"bQg":{"ac":["a_6"]}}'))
 var y={k:A.aB("P<K<f,@>>"),e:A.aB("P<q>"),j:A.aB("ph"),b:A.aB("C"),f:A.aB("~")};(function constants(){E.kUw=new A.n("Ainda n\xe3o h\xe1 mesadas. Pe\xe7a aos pais para criarem uma.",null,null,null,null,null,null,null,null,null,null)
-E.j0M=new A.D(C.C,E.kUw,null)
+E.j0O=new A.D(C.C,E.kUw,null)
 E.kE2=new A.n("ainda podes gastar",null,null,null,null,null,null,null,null,null,null)
 E.l7N=new A.n("Modo filho",null,null,null,null,null,null,null,null,null,null)
 E.liK=new A.n("Sem metas.",null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["M/N55qgYLZeCNjniN/W7fskG8HU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["uIj7nPgBBd50+dDoDgpNafsiiVU="]=a.current})($__dart_deferred_initializers__);
