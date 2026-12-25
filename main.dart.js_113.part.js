@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,B,C,F,A={
-kL4(d){var x,w,v,u,t,s,r=C.c.C(d),q=B.al("(\\d+(?:[.,]\\d{1,2})?)\\s*(?:\u20ac|euros?|eur)?",!1,!1,!1,!1).bg(r)
+kLb(d){var x,w,v,u,t,s,r=C.c.C(d),q=B.al("(\\d+(?:[.,]\\d{1,2})?)\\s*(?:\u20ac|euros?|eur)?",!1,!1,!1,!1).bg(r)
 if(q==null)x=null
 else{w=q.b[1]
 w.toString
@@ -12,7 +12,7 @@ t=C.c.C(w==null?"":w)
 if(t.length===0){w=B.al("\\d+(?:[.,]\\d{1,2})?\\s*(?:\u20ac|euros?|eur)?",!1,!1,!1,!1)
 w=B.V(r,w,"")
 s=B.al("\\b(gastei|paguei|comprei|recebi|ganhei)\\b",!1,!1,!1,!1)
-t=C.c.C(B.V(w,s,""))}return new B.c3M(x,v,t)},
+t=C.c.C(B.V(w,s,""))}return new B.c3N(x,v,t)},
 aNa:function aNa(d){this.a=d},
 b7C:function b7C(d,e,f){var _=this
 _.w=d
@@ -22,29 +22,29 @@ _.z=f
 _.as=_.Q=null
 _.d=$
 _.c=_.a=null},
-hOY:function hOY(){},
-hOZ:function hOZ(d,e){this.a=d
-this.b=e},
-hOW:function hOW(){},
-hOX:function hOX(d){this.a=d},
-hOQ:function hOQ(d){this.a=d},
-hOR:function hOR(d){this.a=d},
-hOP:function hOP(d){this.a=d},
-hOS:function hOS(d){this.a=d},
-hOO:function hOO(d){this.a=d},
-hOT:function hOT(d){this.a=d},
-hOU:function hOU(d){this.a=d},
-hON:function hON(d,e){this.a=d
-this.b=e},
-hOV:function hOV(d){this.a=d},
+hOZ:function hOZ(){},
 hP_:function hP_(d,e){this.a=d
 this.b=e},
-hP0:function hP0(d){this.a=d},
-hP3:function hP3(d){this.a=d},
-hP2:function hP2(d){this.a=d},
+hOX:function hOX(){},
+hOY:function hOY(d){this.a=d},
+hOR:function hOR(d){this.a=d},
+hOS:function hOS(d){this.a=d},
+hOQ:function hOQ(d){this.a=d},
+hOT:function hOT(d){this.a=d},
+hOP:function hOP(d){this.a=d},
+hOU:function hOU(d){this.a=d},
+hOV:function hOV(d){this.a=d},
+hOO:function hOO(d,e){this.a=d
+this.b=e},
+hOW:function hOW(d){this.a=d},
+hP0:function hP0(d,e){this.a=d
+this.b=e},
+hP1:function hP1(d){this.a=d},
 hP4:function hP4(d){this.a=d},
+hP3:function hP3(d){this.a=d},
 hP5:function hP5(d){this.a=d},
-hP1:function hP1(d,e){this.a=d
+hP6:function hP6(d){this.a=d},
+hP2:function hP2(d,e){this.a=d
 this.b=e}},E,D
 J=c[1]
 B=c[0]
@@ -57,53 +57,53 @@ A.aNa.prototype={
 N(){return new A.b7C(new B.Z(C.M,$.a2()),$.YR(),B.a([],y.z))}}
 A.b7C.prototype={
 ap(){this.az()
-this.G0()},
+this.G1()},
 F(){this.x.b4(0)
 var x=this.w
 x.p3$=$.a2()
 x.p2$=0
 this.ai()},
-G0(){var x=0,w=B.m(y.q),v,u=this,t,s,r,q,p
-var $async$G0=B.i(function(d,e){if(d===1)return B.j(e,w)
+G1(){var x=0,w=B.m(y.q),v,u=this,t,s,r,q,p
+var $async$G1=B.i(function(d,e){if(d===1)return B.j(e,w)
 for(;;)switch(x){case 0:r=u.gv()
 q=D.fe(r)
 if(q==null){x=1
 break}r=r.n(0,$.ah(),y.k).H("accounts").au(0,"id, name, type").O("wallet_id",q)
 p=D
 x=3
-return B.e(B.b5(r.ak(r.al("deleted_at","is.null")),r.$ti.c).O("status","active").bD(0,"name"),$async$G0)
+return B.e(B.b5(r.ak(r.al("deleted_at","is.null")),r.$ti.c).O("status","active").bD(0,"name"),$async$G1)
 case 3:r=p.bN(e)
 t=B.T(r).j("N<1>")
-s=B.E(new B.N(r,new A.hOY(),t),t.j("F.E"))
-if(u.c!=null)u.k(new A.hOZ(u,s))
+s=B.E(new B.N(r,new A.hOZ(),t),t.j("F.E"))
+if(u.c!=null)u.k(new A.hP_(u,s))
 case 1:return B.k(v,w)}})
-return B.l($async$G0,w)},
+return B.l($async$G1,w)},
 We(){var x=0,w=B.m(y.q),v,u=2,t=[],s=this,r,q,p,o
 var $async$We=B.i(function(d,e){if(d===1){t.push(e)
 x=u}for(;;)switch(x){case 0:x=s.y?3:4
 break
 case 3:x=5
 return B.e(s.x.dZ(0),$async$We)
-case 5:if(s.c!=null)s.k(new A.hOQ(s))
+case 5:if(s.c!=null)s.k(new A.hOR(s))
 x=1
 break
 case 4:u=7
 q=s.x
 x=10
-return B.e(q.A4(0,new A.hOR(s),new A.hOS(s)),$async$We)
+return B.e(q.A4(0,new A.hOS(s),new A.hOT(s)),$async$We)
 case 10:r=e
 if(!r){q=s.c
 if(q!=null)q.af(y.v).f.aD(B.cW(null,null,null,null,null,C.v,null,B.b("Reconhecimento de voz indispon\xedvel neste dispositivo.",null,null,null,null,null,null,null,null,null),null,C.a3,null,null,null,null,null,null,null,null,null,null))
 x=1
-break}s.k(new A.hOT(s))
+break}s.k(new A.hOU(s))
 x=11
-return B.e(q.A9(new B.Ne(!1,!0,!1,C.uI,0,!1,!1,null,null,"pt_PT",null),new A.hOU(s)),$async$We)
+return B.e(q.A9(new B.Ne(!1,!0,!1,C.uI,0,!1,!1,null,null,"pt_PT",null),new A.hOV(s)),$async$We)
 case 11:u=2
 x=9
 break
 case 7:u=6
 o=t.pop()
-if(s.c!=null){s.k(new A.hOV(s))
+if(s.c!=null){s.k(new A.hOW(s))
 s.c.af(y.v).f.aD(B.cW(null,null,null,null,null,C.v,null,B.b("N\xe3o consegui usar o microfone.",null,null,null,null,null,null,null,null,null),null,C.a3,null,null,null,null,null,null,null,null,null,null))}x=9
 break
 case 6:x=2
@@ -114,7 +114,7 @@ return B.l($async$We,w)},
 Wg(){var x=0,w=B.m(y.q),v,u=2,t=[],s=this,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1
 var $async$Wg=B.i(function(a2,a3){if(a2===1){t.push(a3)
 x=u}for(;;)switch(x){case 0:g=s.w
-f=A.kL4(g.a.a)
+f=A.kLb(g.a.a)
 e=s.gv()
 d=D.fe(e)
 if(f.a!=null){m=f.a
@@ -132,8 +132,8 @@ r=B.R(["p_wallet_id",d,"p_account_id",m,"p_type",l,"p_amount",k,"p_description",
 u=4
 x=7
 return B.e(e.n(0,$.ah(),y.k).bp("create_transaction",r,y.b),$async$Wg)
-case 7:B.cgv(e)
-if(s.c!=null)s.k(new A.hP_(s,f))
+case 7:B.cgw(e)
+if(s.c!=null)s.k(new A.hP0(s,f))
 u=2
 x=6
 break
@@ -153,7 +153,7 @@ n=g
 J.aM(n,C.ak.dH(r,null))
 x=15
 return B.e(o.bA("StringList","finlab_pending_tx",n),$async$Wg)
-case 15:if(s.c!=null)s.k(new A.hP0(s))
+case 15:if(s.c!=null)s.k(new A.hP1(s))
 x=1
 break
 u=3
@@ -173,8 +173,8 @@ break
 case 6:case 1:return B.k(v,w)
 case 2:return B.j(t.at(-1),w)}})
 return B.l($async$Wg,w)},
-D(d){var x,w,v,u,t,s,r=this,q=null,p=r.w,o=A.kL4(p.a.a),n=r.y,m=n?C.u7:C.pW
-m=B.a([B.aE(q,C.p,!1,q,!0,C.v,q,B.aF(),p,q,q,q,q,q,2,B.c8(q,C.aP,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,"gastei 12 euros no caf\xe9",q,q,q,q,q,!0,q,q,q,!0,!0,!1,q,q,q,q,q,q,q,q,B.ar(q,!1,q,q,q,q,q,q,q,q,B.aK(m,n?C.aH:q,q,q),q,q,q,q,r.gcwg(),q,q,q,q,q,"Falar",q),q,q,q,q,q),C.D,!0,q,!0,q,!1,q,C.K,q,q,q,q,q,q,q,q,q,1,q,q,!1,"\u2022",q,new A.hP3(r),q,q,q,!1,q,q,!1,q,!0,q,C.L,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.z,q,C.E,q,q,q,q),C.aL],y.u)
+D(d){var x,w,v,u,t,s,r=this,q=null,p=r.w,o=A.kLb(p.a.a),n=r.y,m=n?C.u7:C.pW
+m=B.a([B.aE(q,C.p,!1,q,!0,C.v,q,B.aF(),p,q,q,q,q,q,2,B.c8(q,C.aP,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,"gastei 12 euros no caf\xe9",q,q,q,q,q,!0,q,q,q,!0,!0,!1,q,q,q,q,q,q,q,q,B.ar(q,!1,q,q,q,q,q,q,q,q,B.aK(m,n?C.aH:q,q,q),q,q,q,q,r.gcwl(),q,q,q,q,q,"Falar",q),q,q,q,q,q),C.D,!0,q,!0,q,!1,q,C.K,q,q,q,q,q,q,q,q,q,1,q,q,!1,"\u2022",q,new A.hP4(r),q,q,q,!1,q,q,!1,q,!0,q,C.L,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.z,q,C.E,q,q,q,q),C.aL],y.u)
 if(C.c.C(p.a.a).length!==0){p=o.a
 if(p==null)p="N\xe3o encontrei o valor."
 else{n=o.b?"Entrada":"Despesa"
@@ -182,101 +182,101 @@ p=$.bx().a?"\u2022\u2022\u2022\u2022":$.dE().m(D.a6(p))
 x=o.c
 x=x.length===0?"":" \xb7 "+x
 x=n+" de "+p+x
-p=x}m.push(B.b(p,q,q,q,q,q,B.v(d).ok.Q,q,q,q))}p=C.b.aH(r.z,new A.hP4(r))?r.Q:q
+p=x}m.push(B.b(p,q,q,q,q,q,B.v(d).ok.Q,q,q,q))}p=C.b.aH(r.z,new A.hP5(r))?r.Q:q
 n=B.a([],y.D)
 for(x=r.z,w=x.length,v=y.E,u=0;u<x.length;x.length===w||(0,B.t)(x),++u){t=x[u]
 s=J.x(t)
-n.push(new B.aT(B.d(s.h(t,"id")),B.b(B.d(s.h(t,"name")),q,q,q,q,q,q,q,q,q),C.U,q,v))}m.push(B.iM(E.lsB,!1,!0,n,new A.hP5(r),q,p,y.w))
-m.push(B.cw(!1,C.N,q,C.hR,q,q,C.bz_,q,q,q,r.gcwh(),q,q))
+n.push(new B.aT(B.d(s.h(t,"id")),B.b(B.d(s.h(t,"name")),q,q,q,q,q,q,q,q,q),C.U,q,v))}m.push(B.iM(E.lsH,!1,!0,n,new A.hP6(r),q,p,y.w))
+m.push(B.cw(!1,C.N,q,C.hR,q,q,C.bz0,q,q,q,r.gcwm(),q,q))
 p=r.as
 if(p!=null)m.push(new F.dK(p,!1,q,q))
 return new D.bo("Lan\xe7ar por voz ou texto",'Diga ou escreva, por exemplo, "gastei 12 euros no caf\xe9" ou "recebi 300 da Paula". Confirme o valor e a conta antes de guardar.',B.H(m,C.t,q,C.i,C.l,0,C.n),q,q)}}
 var z=a.updateTypes(["O<~>()"])
-A.hOY.prototype={
+A.hOZ.prototype={
 $1(d){return B.d(J.o(d,"type"))!=="savings"},
 $S:2}
-A.hOZ.prototype={
+A.hP_.prototype={
 $0(){var x=this.a,w=x.z=this.b
-x.Q=w.length===0?null:B.d(J.o(C.b.hX(w,new A.hOW(),new A.hOX(w)),"id"))},
+x.Q=w.length===0?null:B.d(J.o(C.b.hX(w,new A.hOX(),new A.hOY(w)),"id"))},
 $S:0}
-A.hOW.prototype={
+A.hOX.prototype={
 $1(d){return B.d(J.o(d,"type"))==="bank"},
 $S:2}
-A.hOX.prototype={
+A.hOY.prototype={
 $0(){return C.b.gK(this.a)},
 $S:448}
-A.hOQ.prototype={
-$0(){return this.a.y=!1},
-$S:0}
 A.hOR.prototype={
-$1(d){var x=this.a
-if(x.c!=null)x.k(new A.hOP(x))},
-$S:267}
-A.hOP.prototype={
 $0(){return this.a.y=!1},
 $S:0}
 A.hOS.prototype={
-$1(d){var x
-if((d==="done"||d==="notListening")&&this.a.c!=null){x=this.a
-x.k(new A.hOO(x))}},
-$S:3}
-A.hOO.prototype={
+$1(d){var x=this.a
+if(x.c!=null)x.k(new A.hOQ(x))},
+$S:267}
+A.hOQ.prototype={
 $0(){return this.a.y=!1},
 $S:0}
 A.hOT.prototype={
-$0(){return this.a.y=!0},
+$1(d){var x
+if((d==="done"||d==="notListening")&&this.a.c!=null){x=this.a
+x.k(new A.hOP(x))}},
+$S:3}
+A.hOP.prototype={
+$0(){return this.a.y=!1},
 $S:0}
 A.hOU.prototype={
+$0(){return this.a.y=!0},
+$S:0}
+A.hOV.prototype={
 $1(d){var x=this.a
-if(x.c!=null)x.k(new A.hON(x,d))},
+if(x.c!=null)x.k(new A.hOO(x,d))},
 $S:263}
-A.hON.prototype={
+A.hOO.prototype={
 $0(){var x=this.b.a
 x=x.length!==0?C.b.gK(x).a:""
 this.a.w.san(0,x)
 return x},
 $S:0}
-A.hOV.prototype={
+A.hOW.prototype={
 $0(){return this.a.y=!1},
 $S:0}
-A.hP_.prototype={
+A.hP0.prototype={
 $0(){var x=this.a,w=this.b,v=w.b?"Entrada":"Despesa",u=$.bx().a?"\u2022\u2022\u2022\u2022":$.dE().m(D.a6(w.a))
 w=w.c
 w=w.length===0?"":" ("+w+")"
 x.as=v+" de "+u+w+" lan\xe7ada."
 x.w.cz(0,C.bK)},
 $S:0}
-A.hP0.prototype={
+A.hP1.prototype={
 $0(){var x=this.a
 x.as="Sem liga\xe7\xe3o: guardei o lan\xe7amento neste dispositivo e envio-o quando houver rede (Est\xfadio 5, In\xedcio)."
 x.w.cz(0,C.bK)},
 $S:0}
-A.hP3.prototype={
+A.hP4.prototype={
 $1(d){var x=this.a
-return x.k(new A.hP2(x))},
+return x.k(new A.hP3(x))},
 $S:3}
-A.hP2.prototype={
+A.hP3.prototype={
 $0(){return this.a.as=null},
 $S:0}
-A.hP4.prototype={
+A.hP5.prototype={
 $1(d){return B.d(J.o(d,"id"))===this.a.Q},
 $S:2}
-A.hP5.prototype={
+A.hP6.prototype={
 $1(d){var x=this.a
-return x.k(new A.hP1(x,d))},
+return x.k(new A.hP2(x,d))},
 $S:5}
-A.hP1.prototype={
+A.hP2.prototype={
 $0(){return this.a.Q=this.b},
 $S:0};(function installTearOffs(){var x=a._instance_0u
 var w
-x(w=A.b7C.prototype,"gcwg","We",0)
-x(w,"gcwh","Wg",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(w=A.b7C.prototype,"gcwl","We",0)
+x(w,"gcwm","Wg",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(A.aNa,B.tO)
-x(A.b7C,B.uz)
-w(B.mM,[A.hOY,A.hOW,A.hOR,A.hOS,A.hOU,A.hP3,A.hP4,A.hP5])
-w(B.oY,[A.hOZ,A.hOX,A.hOQ,A.hOP,A.hOO,A.hOT,A.hON,A.hOV,A.hP_,A.hP0,A.hP2,A.hP1])})()
+x(A.b7C,B.uA)
+w(B.mM,[A.hOZ,A.hOX,A.hOS,A.hOT,A.hOV,A.hP4,A.hP5,A.hP6])
+w(B.oY,[A.hP_,A.hOY,A.hOR,A.hOQ,A.hOP,A.hOU,A.hOO,A.hOW,A.hP0,A.hP1,A.hP3,A.hP2])})()
 B.pm(b.typeUniverse,JSON.parse('{"aNa":{"U":[],"q":[],"w":[]},"b7C":{"ac":["aNa"]}}'))
 var y=(function rtii(){var x=B.aB
-return{E:x("aT<f>"),D:x("P<aT<f>>"),z:x("P<K<f,@>>"),u:x("P<q>"),w:x("f"),k:x("ph"),v:x("yn"),b:x("@"),x:x("au?"),q:x("~")}})();(function constants(){E.aBd=new A.aNa(null)
-E.lsB=new B.n("Conta",null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["VGp8QtHYVFLXHUk+jPtvdGS/Ayw="]=a.current})($__dart_deferred_initializers__);
+return{E:x("aT<f>"),D:x("P<aT<f>>"),z:x("P<K<f,@>>"),u:x("P<q>"),w:x("f"),k:x("ph"),v:x("yn"),b:x("@"),x:x("au?"),q:x("~")}})();(function constants(){E.aBe=new A.aNa(null)
+E.lsH=new B.n("Conta",null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["PnIb9zxgOQztOjUmENb7FxbLcVo="]=a.current})($__dart_deferred_initializers__);
