@@ -18,12 +18,12 @@ D(d){var x,w,v,u,t=this,s=null
 if(!t.d)return C.a4
 x=A.v(d).ax
 w=x.Q
-x=(w==null?x.y:w).bd(0.5)
+x=(w==null?x.y:w).be(0.5)
 v=t.e
 if(v===$){u=D.eJw[C.h.av(A.S(new A.A(Date.now(),0,!1)),8)]
 t.e!==$&&A.bI()
 t.e=u
-v=u}return A.cb(s,A.a6(A.a([D.e79,C.a5,A.af(A.b(v,s,s,s,s,s,A.v(d).ok.Q,s,s,s),1),A.as(s,!1,s,s,s,s,s,s,s,s,C.aI3,s,s,s,s,new B.fAt(t),s,s,s,s,s,"Desligar dicas",C.bD)],y.e),C.o,C.i,C.l,0,s),C.N,x,s,s,s,s,s,s,C.a8D,s,s,s)}}
+v=u}return A.cb(s,A.a6(A.a([D.e79,C.a5,A.af(A.b(v,s,s,s,s,s,A.v(d).ok.Q,s,s,s),1),A.as(s,!1,s,s,s,s,s,s,s,s,C.aI3,s,s,s,s,new B.fAt(t),s,s,s,s,s,"Desligar dicas",C.bB)],y.e),C.o,C.i,C.l,0,s),C.N,x,s,s,s,s,s,s,C.a8F,s,s,s)}}
 var z=a.updateTypes([])
 B.fAv.prototype={
 $1(d){var x=this.a
@@ -70,4 +70,4 @@ var y={e:A.aB("P<q>"),p:A.aB("bG"),f:A.aB("~")};(function constants(){var x=a.ma
 D.Iv=new B.aNt(null)
 D.e79=new A.az(C.w9,16,null,null,null)
 D.eJw=x(["Toque longo num bot\xe3o da p\xe1gina inicial mostra a descri\xe7\xe3o e deixa fix\xe1-lo.","O bot\xe3o do olho esconde todos os valores quando est\xe1 em p\xfablico.","Defina um saldo m\xednimo em Est\xfadio 2 \u2192 Dia a dia e a aplica\xe7\xe3o avisa antes de o ultrapassar.","A pontua\xe7\xe3o de sa\xfade financeira (Est\xfadio \u2192 H\xe1bitos) diz o que mais a melhora.","Quanto mais categorias corrigir, melhor a aplica\xe7\xe3o classifica os pr\xf3ximos movimentos.","Crie uma regra para mandar parte de cada sal\xe1rio para um cofre sem pensar nisso.",'Se um m\xeas correr mal, veja "O que mudou desde o m\xeas passado" em Est\xfadio 3 \u2192 Intelig\xeancia.',"Reveja os seguros e as subscri\xe7\xf5es uma vez por ano: costumam subir sem aviso."],A.aB("P<f>"))})()};
-(a=>{a["Zjhb0dPLnI3sF/r2uHRJD9dnDSI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["q/pHwlYC/wT3wR5aoe7lR5JXlxE="]=a.current})($__dart_deferred_initializers__);

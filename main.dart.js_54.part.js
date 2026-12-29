@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,H,F,K,P,L,D,Q,I,M,R,S,B={
-l5B(d){return new B.a0n(d,null)},
+l5E(d){return new B.a0n(d,null)},
 a0n:function a0n(d,e){this.c=d
 this.a=e},
 bVj:function bVj(){this.c=this.a=null},
@@ -107,13 +107,13 @@ ivf:function ivf(d){this.a=d},
 ivk:function ivk(){},
 ive:function ive(){},
 ivl:function ivl(d){this.a=d},
-jwA(d){return B.lzd(d)},
-lzd(d){var x=0,w=A.m(y.H),v=1,u=[],t,s
-var $async$jwA=A.i(function(e,f){if(e===1){u.push(f)
+jwC(d){return B.lzg(d)},
+lzg(d){var x=0,w=A.m(y.H),v=1,u=[],t,s
+var $async$jwC=A.i(function(e,f){if(e===1){u.push(f)
 x=v}for(;;)switch(x){case 0:$.rk().sR(0,d)
 v=3
 x=6
-return A.e(A.c3(),$async$jwA)
+return A.e(A.c3(),$async$jwC)
 case 6:f.bA("Bool","finlab_readonly",d)
 v=1
 x=5
@@ -126,14 +126,14 @@ case 2:x=1
 break
 case 5:return A.k(null,w)
 case 1:return A.j(u.at(-1),w)}})
-return A.l($async$jwA,w)},
-jwB(d){return B.lze(d)},
-lze(d){var x=0,w=A.m(y.H),v=1,u=[],t,s
-var $async$jwB=A.i(function(e,f){if(e===1){u.push(f)
+return A.l($async$jwC,w)},
+jwD(d){return B.lzh(d)},
+lzh(d){var x=0,w=A.m(y.H),v=1,u=[],t,s
+var $async$jwD=A.i(function(e,f){if(e===1){u.push(f)
 x=v}for(;;)switch(x){case 0:$.aIz().sR(0,d)
 v=3
 x=6
-return A.e(A.c3(),$async$jwB)
+return A.e(A.c3(),$async$jwD)
 case 6:f.bA("Bool","finlab_showhelp",d)
 v=1
 x=5
@@ -146,12 +146,12 @@ case 2:x=1
 break
 case 5:return A.k(null,w)
 case 1:return A.j(u.at(-1),w)}})
-return A.l($async$jwB,w)},
-aHD(d){return B.lz7(d)},
-lz7(d){var x=0,w=A.m(y.H),v=1,u=[],t,s,r,q
+return A.l($async$jwD,w)},
+aHD(d){return B.lza(d)},
+lza(d){var x=0,w=A.m(y.H),v=1,u=[],t,s,r,q
 var $async$aHD=A.i(function(e,f){if(e===1){u.push(f)
-x=v}for(;;)switch(x){case 0:r=C.b.kW(E.ah9,new B.jwj(d))
-$.kcx().sR(0,d)
+x=v}for(;;)switch(x){case 0:r=C.b.kW(E.ah9,new B.jwl(d))
+$.kcB().sR(0,d)
 $.aIz().sR(0,r.a[3])
 $.cjW().sR(0,r.a[4])
 v=3
@@ -176,7 +176,7 @@ break
 case 5:return A.k(null,w)
 case 1:return A.j(u.at(-1),w)}})
 return A.l($async$aHD,w)},
-jwj:function jwj(d){this.a=d}},E,T,U,O,G,N
+jwl:function jwl(d){this.a=d}},E,T,U,O,G,N
 J=c[1]
 A=c[0]
 C=c[2]
@@ -206,7 +206,7 @@ K.HL()},
 D(d){var x,w,v=null,u=C.h.ah(this.a.c,0,3),t=y.p,s=A.a([L.u5,A.as(v,!1,v,v,v,v,v,v,v,v,C.bV,v,v,v,v,new B.fBC(d),v,v,v,v,v,"Procurar ferramentas",v)],t)
 t=A.a([],t)
 for(x=0;x<4;++x){w=E.f75[x]
-t.push(new A.d8(w.b,v,A.aK(w.a,v,v,v),v))}return new K.G9(new A.ld(4,u,A.aD(A.aG(s,v,v,A.lU(v,!0,v,t),v,v,v,v,v,E.luN),v,E.c1R,v,v),v),v)}}
+t.push(new A.d8(w.b,v,A.aK(w.a,v,v,v),v))}return new K.G9(new A.ld(4,u,A.aD(A.aG(s,v,v,A.lV(v,!0,v,t),v,v,v,v,v,E.luN),v,E.c1R,v,v),v),v)}}
 B.aO3.prototype={
 N(){var x=$.a2()
 return new B.b6t(new A.Z(new A.ai("1200",C.G,C.F),x),new A.Z(new A.ai("3",C.G,C.F),x),new A.Z(new A.ai("10000",C.G,C.F),x),new A.Z(new A.ai("3",C.G,C.F),x),new A.Z(new A.ai("1500",C.G,C.F),x),A.a([],y.t))}}
@@ -231,11 +231,11 @@ if(u.c!=null)u.k(new B.hsI(u,t))
 case 1:return A.k(v,w)}})
 return A.l($async$au6,w)},
 D(a6){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,a0="\u2022\u2022\u2022\u2022",a1="Cada presta\xe7\xe3o (",a2=e.gv(),a3=$.hq(),a4=y.b,a5=A.a0(a2.p(a3.$1("finlab3_opportunities"),a4))
-if(a5==null)a5=C.aU
+if(a5==null)a5=C.aV
 x=A.a0(a2.p(a3.$1("finlab_credit"),a4))
-if(x==null)x=C.aU
+if(x==null)x=C.aV
 w=A.a0(a2.p(a3.$1("finlab_future"),a4))
-if(w==null)w=C.aU
+if(w==null)w=C.aV
 v=a2.p(a3.$1("finlab8_card_trend"),a4)
 a2=J.x(w)
 u=Math.max(0,D.a7(a2.h(w,"savings_monthly")))
@@ -285,7 +285,7 @@ if(e.as.length===0)k.push(E.l8n)
 a2=A.H(k,C.t,d,C.i,C.l,0,C.n)
 p=A.a([],l)
 for(n=j.length,f=0;k=j.length,f<k;j.length===n||(0,A.t)(j),++f)p.push(new A.cs(new B.hsT(j[f]),d))
-if(k===0)p.push(P.a4h)
+if(k===0)p.push(P.a4j)
 if(j.length!==0){n=new A.a1(j,new B.hsU(),A.T(j).j("a1<1,C>")).aV(0,C.jk)
 p.push(new H.dL("Quando o primeiro acabar, "+($.bx().a?a0:$.aC().m(D.a7(n)))+"/m\xeas ficam livres: use-os no cr\xe9dito mais caro (avalanche) ou no fundo de emerg\xeancia.",!1,d,d))}return G.hK(A.a([new D.bp("IRS a pagar em presta\xe7\xf5es","Quando o IRS \xe9 a pagar e o valor o permite, pode dividi-lo em presta\xe7\xf5es (Julho, Agosto, Setembro...). Veja o efeito na sua tesouraria. Confirme no Portal das Finan\xe7as o n\xfamero m\xe1ximo de presta\xe7\xf5es e as condi\xe7\xf5es.",a4,d,d),new D.bp("Dep\xf3sitos e certificados: ofertas contra o seu horizonte","As melhores ofertas de poupan\xe7a guardadas pela aplica\xe7\xe3o, com o juro l\xedquido (depois de 28 % de imposto) para o montante e os anos que indicar.",a3,d,d),new D.bp("Custo total de cada bem, por ano","Desvaloriza\xe7\xe3o (pre\xe7o de compra menos valor atual, repartido pelos anos que o tem) mais o que gasta a mant\xea-lo. Para o carro entram combust\xedvel, seguro, imposto e manuten\xe7\xe3o dos \xfaltimos 12 meses.",a2,d,d),new D.bp("Quando acabam os cr\xe9ditos","A data de fim de cada cr\xe9dito ao ritmo atual, quanto liberta por m\xeas nesse dia e o que fazer com esse dinheiro.",A.H(p,C.t,d,C.i,C.l,0,C.n),d,d),new D.bp("D\xedvida dos cart\xf5es: est\xe1 a crescer?","O saldo em d\xedvida de cada cart\xe3o no fim dos \xfaltimos 4 meses. Tr\xeas subidas seguidas d\xe3o um aviso.",S.pt(v,new B.hsV(a6),y.P),d,d)],l))}}
 B.aO1.prototype={
@@ -323,11 +323,11 @@ return A.l($async$zd,w)},
 aUm(d,e,f,g,h){var x=f/1200,w=Math.max(0.5,g-h)*12,v=1+x,u=Math.max(0,d-e*Math.pow(v,g*12))
 return x===0?u/w:u*x/(Math.pow(v,w)-1)},
 D(c5){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7=this,b8=null,b9="avg_expense",c0="\u2022\u2022\u2022\u2022",c1=b7.gv(),c2=$.hq(),c3=y.b,c4=A.a0(c1.p(c2.$1("finlab_security"),c3))
-if(c4==null)c4=C.aU
+if(c4==null)c4=C.aV
 x=A.a0(c1.p(c2.$1("finlab_future"),c3))
-if(x==null)x=C.aU
+if(x==null)x=C.aV
 w=A.a0(c1.p(c2.$1("finlab_income"),c3))
-if(w==null)w=C.aU
+if(w==null)w=C.aV
 c1=b7.Q
 if(c1.a.a.length===0&&D.a7(J.o(x,b9))>0)c1.san(0,C.h.q(C.e.a_(D.a7(J.o(x,b9)))))
 c2=b7.as
@@ -499,7 +499,7 @@ break
 case 5:return A.k(null,w)
 case 1:return A.j(u.at(-1),w)}})
 return A.l($async$zd,w)},
-D(d){var x=null,w=$.kcx(),v=$.rk(),u=y.C,t=$.aIz(),s=this.w,r=this.y,q=this.x,p=q>0?C.aA:C.ag,o=y.p
+D(d){var x=null,w=$.kcB(),v=$.rk(),u=y.C,t=$.aIz(),s=this.w,r=this.y,q=this.x,p=q>0?C.aA:C.ag,o=y.p
 return G.hK(A.a([new D.bp("Perfil de utiliza\xe7\xe3o","Escolha como quer usar os Est\xfadios: o perfil liga ou desliga as explica\xe7\xf5es e a confirma\xe7\xe3o dupla ao apagar. Pode ajustar cada uma depois, nos cart\xf5es abaixo.",new A.iU(w,new B.ivi(),x,x,y.B),x,x),new D.bp("Modo s\xf3 leitura","Para entregar o telem\xf3vel a algu\xe9m: as listas deixam de se poder alterar (adicionar ou apagar). Se tiver c\xf3digo de acesso, \xe9 preciso para sair deste modo.",new A.iU(v,new B.ivj(d),x,x,u),x,x),new D.bp("Explica\xe7\xf5es em cada cart\xe3o","Cada cart\xe3o tem uma frase que explica o que faz e como usar. Se preferir ecr\xe3s mais limpos, escolha mostr\xe1-la s\xf3 quando tocar no (i).",new A.iU(t,new B.ivk(),x,x,u),x,x),new D.bp("Utiliza\xe7\xe3o desta semana","Quantas vezes abriu o Est\xfadio, em quantos dispositivos e quantos erros houve. Na segunda-feira recebe uma notifica\xe7\xe3o com este resumo.",A.a6(A.a([new N.oB("Aberturas",""+s,x,x,x),new N.oB("Dispositivos",""+r,x,x,x),new N.oB("Erros",""+q,x,p,x)],o),C.o,C.kZ,C.l,0,x),x,x),E.dbg,new D.bp("Perfis de utiliza\xe7\xe3o","Escolha um perfil e o Est\xfadio mostra o essencial para si: iniciante, fam\xedlia, independente ou avan\xe7ado.",A.c0(C.zJ,E.llC,new B.ivl(d)),x,x)],o))}}
 var z=a.updateTypes(["~()"])
 B.fBC.prototype={
@@ -562,7 +562,7 @@ q=J.G(t.h(s,"rising"),!0)?" \u26a0 a crescer":""
 q=A.a([new A.D(C.cB,A.b(r+q,h,h,h,h,h,A.v(v).ok.x,h,h,h),h)],g)
 for(r=D.bO(t.h(s,"points")),p=r.length,o=0;o<r.length;r.length===p||(0,A.t)(r),++o){n=r[o]
 m=J.x(n)
-l=$.kWc().m(A.ba(A.d(m.h(n,"m"))))
+l=$.kWf().m(A.ba(A.d(m.h(n,"m"))))
 k=m.h(n,"debt")
 if(!(typeof k=="number")){k=A.ae(A.d(k==null?"":k))
 if(k==null)k=0}j=C.b.I(D.bO(t.h(s,"points")),1,new B.hsM(),w)
@@ -594,7 +594,7 @@ $S:0}
 B.hfy.prototype={
 $1(d){var x="end_date",w=J.x(d),v=A.d(w.h(d,x))
 if(A.aW(v)!=null){w=A.d(w.h(d,x))
-w=!A.aW(w).bt(this.a)}else w=!0
+w=!A.aW(w).bu(this.a)}else w=!0
 return w},
 $S:2}
 B.hfH.prototype={
@@ -638,7 +638,7 @@ n=s.a?p:$.aC().m(D.a7(n))
 if(w==null)o=""
 else{o=u.$1(o)
 o=" \xb7 "+(s.a?p:$.aC().m(D.a7(o/w)))+" por dia"}o=A.b(t+" de "+n+o,r,r,r,r,r,r,r,r,r)
-return A.a9(!1,C.H,!0,r,!0,r,r,r,!0,r,r,r,r,r,r,r,r,r,!1,r,r,r,r,r,o,r,v,r,A.b(m?"":$.kqf().m(l),r,r,r,r,r,r,r,r,r),r)},
+return A.a9(!1,C.H,!0,r,!0,r,r,r,!0,r,r,r,r,r,r,r,r,r,!1,r,r,r,r,r,o,r,v,r,A.b(m?"":$.kqi().m(l),r,r,r,r,r,r,r,r,r),r)},
 $S:89}
 B.hfF.prototype={
 $0(){return A.ao(this.a).a0("/finlab/vida?tab=2",null,y.X)},
@@ -747,7 +747,7 @@ B.eCf.prototype={
 $1(d){var x,w,v=A.d(J.o(d,"end_date")),u=A.aW(v)
 if(u==null)return"Sem data de fim"
 x=C.h.a9(u.by(new A.A(Date.now(),0,!1)).a,864e8)
-v=$.kqf().m(u)
+v=$.kqi().m(u)
 w=x<0?"terminou":"em "+x+" dias"
 return"Termina a "+v+" ("+w+")"},
 $S:8}
@@ -766,7 +766,7 @@ $1(d){var x="end_date",w=J.x(d)
 if(w.h(d,x)!=null){w=A.d(w.h(d,x))
 w=A.aW(w)
 w.toString
-w=!w.bt(new A.A(Date.now(),0,!1))}else w=!0
+w=!w.bu(new A.A(Date.now(),0,!1))}else w=!0
 return w},
 $S:2}
 B.eC_.prototype={
@@ -799,8 +799,8 @@ $3(d,e,f){var x=null
 return A.dU(C.H,x,x,new B.ivf(this.a),x,x,A.b(e?"S\xf3 leitura":"Edi\xe7\xe3o permitida",x,x,x,x,x,x,x,x,x),e)},
 $S:424}
 B.ivf.prototype={
-$1(d){return this.bPL(d)},
-bPL(d){var x=0,w=A.m(y.H),v,u=this,t,s,r,q
+$1(d){return this.bPM(d)},
+bPM(d){var x=0,w=A.m(y.H),v,u=this,t,s,r,q
 var $async$$1=A.i(function(e,f){if(e===1)return A.j(f,w)
 for(;;)switch(x){case 0:q=!d
 if(q){x=5
@@ -828,7 +828,7 @@ case 11:r=!0
 case 10:if(r){if(t.e!=null)t.af(y.q).f.aD(L.bwY)
 x=1
 break}case 4:x=13
-return A.e(B.jwA(d),$async$$1)
+return A.e(B.jwC(d),$async$$1)
 case 13:case 1:return A.k(v,w)}})
 return A.l($async$$1,w)},
 $S:118}
@@ -837,12 +837,12 @@ $3(d,e,f){var x=null
 return A.dU(C.H,x,x,new B.ive(),x,x,A.b(e?"Sempre vis\xedveis":"S\xf3 ao tocar no (i)",x,x,x,x,x,x,x,x,x),e)},
 $S:424}
 B.ive.prototype={
-$1(d){return B.jwB(d)},
+$1(d){return B.jwD(d)},
 $S:4}
 B.ivl.prototype={
 $0(){return A.ao(this.a).a0("/finlab/inicio",null,y.X)},
 $S:0}
-B.jwj.prototype={
+B.jwl.prototype={
 $1(d){return d.a[0]===this.a},
 $S:1088};(function installTearOffs(){var x=a._instance_0u
 x(B.b6t.prototype,"gaQb","aQc",0)
@@ -852,7 +852,7 @@ x(B.bVj,A.ac)
 w(A.p0,[B.fBC,B.hsJ,B.hsI,B.hsQ,B.hfx,B.hfw,B.hfF,B.hfG,B.eC1,B.eBY,B.ivd,B.ivl])
 w(A.tX,[B.aO3,B.aO1,B.aNy,B.aOl])
 w(A.uG,[B.b6t,B.b5K,B.bPv,B.cak])
-w(A.mN,[B.hsN,B.hsP,B.hsR,B.hsS,B.hsT,B.hsU,B.hsV,B.hsL,B.hsK,B.hfy,B.hfH,B.hfB,B.hfE,B.eC9,B.eC4,B.eC3,B.eC8,B.eCd,B.eCb,B.eCc,B.eCa,B.eC7,B.eC5,B.eCf,B.eC6,B.eCe,B.eBZ,B.ivc,B.ivi,B.ivg,B.ivh,B.ivj,B.ivf,B.ivk,B.ive,B.jwj])
+w(A.mN,[B.hsN,B.hsP,B.hsR,B.hsS,B.hsT,B.hsU,B.hsV,B.hsL,B.hsK,B.hfy,B.hfH,B.hfB,B.hfE,B.eC9,B.eC4,B.eC3,B.eC8,B.eCd,B.eCb,B.eCc,B.eCa,B.eC7,B.eC5,B.eCf,B.eC6,B.eCe,B.eBZ,B.ivc,B.ivi,B.ivg,B.ivh,B.ivj,B.ivf,B.ivk,B.ive,B.jwl])
 w(A.qQ,[B.hsO,B.hsM,B.hfI,B.hfz,B.hfA,B.hfC,B.hfD,B.eC2,B.eC0,B.eC_])})()
 A.pq(b.typeUniverse,JSON.parse('{"a0n":{"U":[],"q":[],"w":[]},"bVj":{"ac":["a0n"]},"aO3":{"U":[],"q":[],"w":[]},"aO1":{"U":[],"q":[],"w":[]},"aNy":{"U":[],"q":[],"w":[]},"aOl":{"U":[],"q":[],"w":[]},"b6t":{"ac":["aO3"]},"b5K":{"ac":["aO1"]},"bPv":{"ac":["aNy"]},"cak":{"ac":["aOl"]}}'))
 var y=(function rtii(){var x=A.aB
@@ -871,7 +871,7 @@ E.kKI=new A.n("\u2022 An\xe1lise do c\xf3digo sem erros",null,null,null,null,nul
 E.l5p=new A.n("\u2022 Testes autom\xe1ticos dos c\xe1lculos e dos ecr\xe3s",null,null,null,null,null,null,null,null,null,null)
 E.l_Y=new A.n("\u2022 As fun\xe7\xf5es do servidor, uma a uma",null,null,null,null,null,null,null,null,null,null)
 E.kSf=new A.n("\u2022 Teste de ponta a ponta com dados de teste (desfeitos no fim)",null,null,null,null,null,null,null,null,null,null)
-E.kP4=new A.n("Corre-se com: python scripts/predeploy_check.py",null,C.a46,null,null,null,null,null,null,null,null)
+E.kP4=new A.n("Corre-se com: python scripts/predeploy_check.py",null,C.a48,null,null,null,null,null,null,null,null)
 E.fKK=x([E.kKI,E.l5p,E.l_Y,E.kSf,C.S,E.kP4],y.p)
 E.c1M=new A.fZ(C.A,C.i,C.l,C.t,null,C.n,null,0,E.fKK,null)
 E.dbg=new D.bp("Verifica\xe7\xe3o antes de publicar","Antes de cada publica\xe7\xe3o corre o script de verifica\xe7\xe3o. Se algum teste falhar, a publica\xe7\xe3o n\xe3o avan\xe7a.",E.c1M,null,null)
@@ -912,6 +912,6 @@ E.llC=new A.n("Escolher o meu perfil",null,null,null,null,null,null,null,null,nu
 E.ls4=new A.n("\u2022 Confirme os subs\xeddios de f\xe9rias e de Natal proporcionais e as f\xe9rias por gozar.",null,null,null,null,null,null,null,null,null,null)
 E.luN=new A.n("Est\xfadio financeiro 8",null,null,null,null,null,null,null,null,null,null)
 E.lvU=new A.n("Registar pagamentos",null,null,null,null,null,null,null,null,null,null)})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"lWz","kqf",()=>A.aN("dd/MM/yyyy",null))
-x($,"m_b","kWc",()=>A.aN("MMM yy","pt_PT"))})()};
-(a=>{a["KGVbk65OUKObjZXnWXAR+xe9nQ4="]=a.current})($__dart_deferred_initializers__);
+x($,"lWD","kqi",()=>A.aN("dd/MM/yyyy",null))
+x($,"m_f","kWf",()=>A.aN("MMM yy","pt_PT"))})()};
+(a=>{a["5mV1EKiYvA4cKbF5F5jfVJ0C9Pc="]=a.current})($__dart_deferred_initializers__);

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-l1F(){return new B.a_f(null)},
+l1I(){return new B.a_f(null)},
 a_f:function a_f(d){this.a=d},
 bQO:function bQO(d,e){var _=this
 _.w=d
@@ -40,7 +40,7 @@ return A.e(A.b5(q.al(q.ak("deleted_at","is.null")),q.$ti.c),$async$rV)
 case 3:s=e
 q=t.H("goals").au(0,"name, target_amount, current_amount, deadline").O("wallet_id",p)
 x=4
-return A.e(A.b5(q.al(q.ak("deleted_at","is.null")),q.$ti.c).O("completed",!1).dDa(0,"deadline",!1),$async$rV)
+return A.e(A.b5(q.al(q.ak("deleted_at","is.null")),q.$ti.c).O("completed",!1).dDb(0,"deadline",!1),$async$rV)
 case 4:r=e
 if(u.c!=null)u.k(new B.eU7(u,s,r))
 case 1:return A.k(v,w)}})
@@ -108,4 +108,4 @@ E.j1f=new A.D(C.C,E.kV9,null)
 E.kEF=new A.n("ainda podes gastar",null,null,null,null,null,null,null,null,null,null)
 E.l8v=new A.n("Modo filho",null,null,null,null,null,null,null,null,null,null)
 E.ljt=new A.n("Sem metas.",null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["at/EbFCubXMUI2e//R3JKr2tGgk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["tChgK7vlwcJ7GCWVPhfe3E48i/8="]=a.current})($__dart_deferred_initializers__);

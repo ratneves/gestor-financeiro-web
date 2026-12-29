@@ -1,8 +1,8 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,G,E,C={
-kFb(d){var x="0",w=$.a2()
+kFe(d){var x="0",w=$.a2()
 return new C.h8n(d,new A.Z(B.M,w),new A.Z(new A.ai("14",B.G,B.F),w),new A.Z(new A.ai(x,B.G,B.F),w),new A.Z(new A.ai("21",B.G,B.F),w),new A.Z(new A.ai(x,B.G,B.F),w),new A.Z(new A.ai(x,B.G,B.F),w),new A.Z(new A.ai(x,B.G,B.F),w),new A.Z(new A.ai(x,B.G,B.F),w),new A.Z(new A.ai(x,B.G,B.F),w),new A.Z(new A.ai("40",B.G,B.F),w),new A.Z(new A.ai(x,B.G,B.F),w),A.a([],y.L))},
-l7V(){return new C.a1x(null)},
+l7Y(){return new C.a1x(null)},
 h8n:function h8n(d,e,f,g,h,i,j,k,l,m,n,o,p){var _=this
 _.a=d
 _.b=e
@@ -76,11 +76,11 @@ C=a.updateHolder(c[15],C)
 F=c[86]
 D=c[40]
 C.h8n.prototype={
-gdgs(){var x,w,v,u=this,t=A.a([u.b,u.c,u.d,u.e,u.f,u.r,u.w,u.x,u.y,u.z,u.Q],y.B)
+gdgt(){var x,w,v,u=this,t=A.a([u.b,u.c,u.d,u.e,u.f,u.r,u.w,u.x,u.y,u.z,u.Q],y.B)
 for(x=u.at,w=x.length,v=0;v<x.length;x.length===w||(0,A.t)(x),++v)t.push(x[v].b)
 return t},
 F(){var x,w,v,u
-for(x=this.gdgs(),w=x.length,v=0;v<w;++v){u=x[v]
+for(x=this.gdgt(),w=x.length,v=0;v<w;++v){u=x[v]
 u.p3$=$.a2()
 u.p2$=0}},
 gaE(d){return this.a}}
@@ -90,7 +90,7 @@ return x.a+x.f-x.r-x.w},
 gAw(){var x=this.y+this.x
 return x<=0?0:this.gIJ()/x}}
 C.a1x.prototype={
-N(){var x=C.kFb("Emprego atual"),w=C.kFb("Nova proposta"),v=A.a([],y.t),u=$.a2(),t=Date.now()
+N(){var x=C.kFe("Emprego atual"),w=C.kFe("Nova proposta"),v=A.a([],y.t),u=$.a2(),t=Date.now()
 return new C.b5A(x,w,v,new A.Z(new A.ai("0",B.G,B.F),u),new A.Z(new A.ai(""+A.z(new A.A(t,0,!1)),B.G,B.F),u))}}
 C.b5A.prototype={
 ap(){this.az()
@@ -106,7 +106,7 @@ x=v.ay
 x.p3$=w
 x.p2$=0
 v.ai()},
-cYq(){return this.k(new C.hb7())},
+cYr(){return this.k(new C.hb7())},
 K7(){var x=0,w=A.m(y.H),v=1,u=[],t=this,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6
 var $async$K7=A.i(function(a7,a8){if(a7===1){u.push(a8)
 x=v}for(;;)switch(x){case 0:a1=t.gv()
@@ -117,7 +117,7 @@ j=a3.H("employments").aZ(0)
 j=A.b5(j.al(j.ak("deleted_at","is.null")),j.$ti.c)
 a5=D
 x=6
-return A.e(A.b5(j.al(j.ak("ended_on","is.null")),j.$ti.c).bH(0,"started_on",!1).cQ(1),$async$K7)
+return A.e(A.b5(j.al(j.ak("ended_on","is.null")),j.$ti.c).bI(0,"started_on",!1).cQ(1),$async$K7)
 case 6:s=a5.bO(a8)
 x=J.aJ(s)!==0?7:8
 break
@@ -143,7 +143,7 @@ if(e==null)e=0}e=B.e.a_(e)
 j.push(new A.p(f,new A.Z(new A.ai(""+e,B.G,B.F),$.a2())))}case 8:j=a3.H("employment_offers").aZ(0)
 a5=D
 x=10
-return A.e(A.b5(j.al(j.ak("deleted_at","is.null")),j.$ti.c).bH(0,"received_on",!1),$async$K7)
+return A.e(A.b5(j.al(j.ak("deleted_at","is.null")),j.$ti.c).bI(0,"received_on",!1),$async$K7)
 case 10:t.y=a5.bO(a8)
 a2=a1.n(0,$.ag(),a2).gaw().e.a
 o=a2==null?null:a2.r
@@ -169,7 +169,7 @@ t.Q=D.a7(J.o(l,"monthly_debt"))
 k=D.a7(J.o(m,"payslips"))
 if(k>0&&D.a7(J.o(m,"gross_ytd"))>0){a1=D.a7(J.o(m,"gross_ytd"))
 a2=D.a7(J.o(m,"irs_ytd"))/k*12
-d=t.bp2(a1/k*12,D.a7(J.o(m,"ss_ytd"))/k*12)
+d=t.bp3(a1/k*12,D.a7(J.o(m,"ss_ytd"))/k*12)
 if(d>100&&a2>100)t.z=B.e.ah(a2/d,0.6,1.5)}case 14:case 12:v=1
 x=5
 break
@@ -183,8 +183,8 @@ case 5:if(t.c!=null)t.k(new C.hb6(t))
 return A.k(null,w)
 case 1:return A.j(u.at(-1),w)}})
 return A.l($async$K7,w)},
-bp2(d,e){return Math.max(0,A.SW(Math.max(0,d-A.aHz(d,e,4104)),B.mi)-250)},
-cyt(d){var x,w="months_paid",v="meal_type",u="benefits_yearly",t=this.x,s=J.x(d)
+bp3(d,e){return Math.max(0,A.SW(Math.max(0,d-A.aHz(d,e,4104)),B.mi)-250)},
+cyu(d){var x,w="months_paid",v="meal_type",u="benefits_yearly",t=this.x,s=J.x(d)
 t.b.san(0,""+B.e.a_(D.a7(s.h(d,"gross_monthly"))))
 x=D.a7(s.h(d,w))>0?B.e.a_(D.a7(s.h(d,w))):14
 t.c.san(0,""+x)
@@ -196,10 +196,10 @@ if(D.a7(s.h(d,u))>0){t=t.at
 B.b.am(t)
 s=B.e.a_(D.a7(s.h(d,u)))
 t.push(new A.p("Benef\xedcios da proposta",new A.Z(new A.ai(""+s,B.G,B.F),$.a2())))}this.k(new C.haZ())},
-bo2(d){var x,w,v,u,t,s=E.bT(d.b),r=d.c,q=E.bT(r)===0?14:E.bT(r),p=s*q+E.bT(d.f)*this.as,o=p*0.11,n=this.bp2(p,o)*this.z,m=d.as?10.2:6.15
+bo3(d){var x,w,v,u,t,s=E.bT(d.b),r=d.c,q=E.bT(r)===0?14:E.bT(r),p=s*q+E.bT(d.f)*this.as,o=p*0.11,n=this.bp3(p,o)*this.z,m=d.as?10.2:6.15
 r=d.d
 x=d.e
-w=E.bT(r)*E.bT(x)*11-Math.max(0,E.bT(r)-m)*E.bT(x)*11*(A.kN_(Math.max(0,p-A.aHz(p,o,4104)))+0.11)
+w=E.bT(r)*E.bT(x)*11-Math.max(0,E.bT(r)-m)*E.bT(x)*11*(A.kN2(Math.max(0,p-A.aHz(p,o,4104)))+0.11)
 x=d.r
 v=Math.max(0,5-E.bT(x))*46
 r=E.bT(d.w)
@@ -207,28 +207,28 @@ u=E.bT(d.y)
 x=E.bT(x)
 t=E.bT(d.x)
 return new C.i_B(p-o-n+w,p,n,o,w,B.b.I(d.at,0,new C.haY(),y.i),v*(r*2*0.36+u),x*46*2,v*t*2/60,E.bT(d.z)*46)},
-bo0(d,e){var x,w,v,u,t,s,r,q,p,o,n=this,m=null,l=e?"Escolha uma proposta guardada ou preencha \xe0 m\xe3o.":"Preenchido com o seu emprego atual. Pode ajustar.",k=y.p,j=A.a([],k)
+bo1(d,e){var x,w,v,u,t,s,r,q,p,o,n=this,m=null,l=e?"Escolha uma proposta guardada ou preencha \xe0 m\xe3o.":"Preenchido com o seu emprego atual. Pode ajustar.",k=y.p,j=A.a([],k)
 if(e&&n.y.length!==0){x=A.a([],y.z)
 for(w=n.y,v=w.length,u=y.A,t=0;t<w.length;w.length===v||(0,A.t)(w),++t){s=w[t]
 r=J.x(s)
 q=A.d(r.h(s,"company"))
 r=r.h(s,"role")
-x.push(new A.aT(s,A.b(q+" \xb7 "+A.d(r==null?"":r),m,m,m,m,m,m,m,m,m),B.U,m,u))}j.push(A.iO(F.kJ0,!1,!0,x,new C.hb2(n),m,m,y.P))}x=n.gbrL()
+x.push(new A.aT(s,A.b(q+" \xb7 "+A.d(r==null?"":r),m,m,m,m,m,m,m,m,m),B.U,m,u))}j.push(A.iO(F.kJ0,!1,!0,x,new C.hb2(n),m,m,y.P))}x=n.gbrN()
 j.push(A.bd(B.T,A.a([new E.cK("Bruto mensal",d.b,"\u20ac",x,m,m),new E.cK("Meses pagos",d.c,m,x,110,m),new E.cK("Refei\xe7\xe3o/dia",d.d,"\u20ac",x,130,m),new E.cK("Dias de refei\xe7\xe3o/m\xeas",d.e,m,x,150,m),new E.cK("B\xf3nus anual (bruto)",d.f,"\u20ac",x,170,m),new E.cK("Teletrabalho dias/sem.",d.r,m,x,160,m),new E.cK("Dist\xe2ncia (ida)",d.w,"km",x,130,m),new E.cK("Tempo (ida)",d.x,"min",x,130,m),new E.cK("Estacionamento/passe por dia",d.y,"\u20ac",x,190,m),new E.cK("Horas por semana",d.z,m,x,140,m),new E.cK("Custo de mudar (\xfanico)",d.Q,"\u20ac",x,170,m)],k),B.X,B.O,8,8))
 j.push(A.dU(B.H,!0,m,new C.hb3(n,d),m,F.kZJ,F.leA,d.as))
 j.push(F.la4)
 for(w=d.at,v=w.length,t=0;t<w.length;w.length===v||(0,A.t)(w),++t){p=w[t]
-j.push(A.a6(A.a([new A.cJ(1,B.av,A.b(p.a,m,m,m,m,m,m,m,m,m),m),new E.cK("\u20ac/ano",p.b,m,x,110,m),new A.dk(m,m,m,m,m,B.fT,m,m,m,m,m,m,new C.hb4(n,d,p),m,m,!1,"Remover",m,m,m,m,m,B.aX,m)],k),B.o,B.i,B.l,0,m))}k=A.a([],k)
+j.push(A.a6(A.a([new A.cJ(1,B.av,A.b(p.a,m,m,m,m,m,m,m,m,m),m),new E.cK("\u20ac/ano",p.b,m,x,110,m),new A.dh(m,m,m,m,m,B.fT,m,m,m,m,m,m,new C.hb4(n,d,p),m,m,!1,"Remover",m,m,m,m,m,B.aT,m)],k),B.o,B.i,B.l,0,m))}k=A.a([],k)
 for(t=0;t<6;++t){o=F.hqt[t]
 k.push(A.eG(m,A.b(o,m,m,m,m,m,m,m,m,m),new C.hb5(n,d,o),m))}j.push(A.bd(B.T,k,B.X,B.O,0,6))
 return new D.bp(d.a,l,A.H(j,B.t,m,B.i,B.l,0,B.n),m,m)},
-cL9(d){return this.bo0(d,!1)},
+cLa(d){return this.bo1(d,!1)},
 D(c0){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7=this,b8=null,b9="\u2022\u2022\u2022\u2022"
 if(!b7.at)return A.aD(A.aG(b8,b8,b8,b8,b8,b8,b8,b8,b8,F.bAY),b8,B.aC,b8,b8)
 x=b7.w
-w=b7.bo2(x)
+w=b7.bo3(x)
 v=b7.x
-u=b7.bo2(v)
+u=b7.bo3(v)
 t=E.bT(v.b)>0
 s=u.a
 r=s/12
@@ -257,9 +257,9 @@ a6=a0.a?b9:$.dE().m(D.a7(a6))
 a7=u.gAw()
 a0=a0.a?b9:$.dE().m(D.a7(a7))
 e=d+" "+a1+" l\xedquidos por m\xeas na conta ("+a2+" por ano). Contando benef\xedcios, desloca\xe7\xe3o e teletrabalho, a diferen\xe7a real \xe9 "+a3+" por m\xeas ("+a4+" por ano). "+a5+" de "+a6+" para "+a0+"."}d=A.aG(b8,b8,b8,b8,b8,b8,b8,b8,b8,F.bAY)
-x=b7.cL9(x)
-v=b7.bo0(v,!0)
-a0=b7.gbrL()
+x=b7.cLa(x)
+v=b7.bo1(v,!0)
+a0=b7.gbrN()
 a1=y.p
 a0=A.H(A.a([A.bd(B.T,A.a([new E.cK("Dias de f\xe9rias por gozar",b7.ax,b8,a0,170,b8),new E.cK("Meses trabalhados este ano",b7.ay,b8,a0,190,b8)],a1),B.X,B.O,8,8),B.q,new A.cs(new C.hb9(b7),b8)],a1),B.t,b8,B.i,B.l,0,B.n)
 a2=y.i
@@ -352,7 +352,7 @@ C.haY.prototype={
 $2(d,e){return d+E.bT(e.b)},
 $S:5544}
 C.hb2.prototype={
-$1(d){if(d!=null)this.a.cyt(d)},
+$1(d){if(d!=null)this.a.cyu(d)},
 $S:5545}
 C.hb3.prototype={
 $1(d){return this.a.k(new C.hb1(this.b,d))},
@@ -401,7 +401,7 @@ C.hb8.prototype={
 $0(){var x=this.b
 return this.a.as=x.gK(x)},
 $S:0};(function installTearOffs(){var x=a._instance_0u
-x(C.b5A.prototype,"gbrL","cYq",0)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
+x(C.b5A.prototype,"gbrN","cYr",0)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
 x(A.at,[C.h8n,C.i_B])
 w(C.a1x,A.tX)
 w(C.b5A,A.uG)
@@ -426,4 +426,4 @@ F.kZJ=new A.n("Cart\xe3o isenta at\xe9 10,20 \u20ac/dia; em dinheiro, 6,15 \u20a
 F.la4=new A.n("Benef\xedcios que n\xe3o entram na conta (por ano)",null,null,null,null,null,null,null,null,null,null)
 F.bAY=new A.n("Comparar emprego",null,null,null,null,null,null,null,null,null,null)
 F.leA=new A.n("Subs\xeddio de refei\xe7\xe3o em cart\xe3o",null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["mpvR1GdN1/QlNFZvcfcRzseFuiA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["+Jtg1rFEPGeJ0rBb0kty7GA8oGc="]=a.current})($__dart_deferred_initializers__);
