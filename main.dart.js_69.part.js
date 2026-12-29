@@ -1,5 +1,5 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,E,B={jTo:function jTo(){},bCw:function bCw(d){this.a=d},dBP:function dBP(d){this.a=d},dBS:function dBS(){},dBR:function dBR(){},dBQ:function dBQ(d){this.a=d},dBO:function dBO(d){this.a=d}},D
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,E,B={jTq:function jTq(){},bCw:function bCw(d){this.a=d},dBP:function dBP(d){this.a=d},dBS:function dBS(){},dBR:function dBR(){},dBQ:function dBQ(d){this.a=d},dBO:function dBO(d){this.a=d}},D
 J=c[1]
 A=c[0]
 C=c[2]
@@ -8,11 +8,11 @@ B=a.updateHolder(c[19],B)
 D=c[43]
 B.bCw.prototype={
 aj(d,e){var x=null,w=A.as(x,!1,x,x,x,x,x,x,x,x,C.cu,x,x,x,x,new B.dBP(e),x,x,x,x,x,"Atualizar concentra\xe7\xe3o",x)
-return new E.bp("Concentra\xe7\xe3o por ativo","Avisa quando um ativo representa mais de 25 % das posi\xe7\xf5es com lotes registados. Exige pre\xe7os v\xe1lidos na moeda da carteira, com at\xe9 7 dias de antiguidade. N\xe3o inclui ativos sem lotes, dinheiro ou im\xf3veis e n\xe3o executa transa\xe7\xf5es.",A.bm(e.p($.ktd(),y.b),new B.dBQ(d),new B.dBR(),new B.dBS(),!1,!0,!1,y.P,y.l),w,x)}}
+return new E.bp("Concentra\xe7\xe3o por ativo","Avisa quando um ativo representa mais de 25 % das posi\xe7\xf5es com lotes registados. Exige pre\xe7os v\xe1lidos na moeda da carteira, com at\xe9 7 dias de antiguidade. N\xe3o inclui ativos sem lotes, dinheiro ou im\xf3veis e n\xe3o executa transa\xe7\xf5es.",A.bm(e.p($.ktg(),y.b),new B.dBQ(d),new B.dBR(),new B.dBS(),!1,!0,!1,y.P,y.l),w,x)}}
 var z=a.updateTypes([])
-B.jTo.prototype={
-$1(d){return this.bV8(d)},
-bV8(d){var x=0,w=A.m(y.P),v,u,t,s,r,q,p,o
+B.jTq.prototype={
+$1(d){return this.bV9(d)},
+bV9(d){var x=0,w=A.m(y.P),v,u,t,s,r,q,p,o
 var $async$$1=A.i(function(e,f){if(e===1)return A.j(f,w)
 for(;;)switch(x){case 0:d.p($.Fr(),y.k)
 if(d.p($.Tm(),y.y)){v=A.R(["complete",!1,"reason","Demonstra\xe7\xe3o \u2014 sem posi\xe7\xf5es reais.","items",[]],y.N,y.z)
@@ -38,7 +38,7 @@ case 1:return A.k(v,w)}})
 return A.l($async$$1,w)},
 $S:100}
 B.dBP.prototype={
-$0(){var x=this.a,w=$.ktd()
+$0(){var x=this.a,w=$.ktg()
 if(x.e==null)A.W(A.ab('Cannot use "ref" after the widget was disposed.'))
 x.gag().a7(w)
 return null},
@@ -69,7 +69,7 @@ $S:101}
 B.dBO.prototype={
 $0(){return A.ao(this.a).a0("/investments/recommendations",null,y.X)},
 $S:0};(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.mN,[B.jTo,B.dBQ])
+x(A.mN,[B.jTq,B.dBQ])
 w(B.bCw,A.BH)
 x(A.p0,[B.dBP,B.dBS,B.dBO])
 w(B.dBR,A.qQ)})()
@@ -79,5 +79,5 @@ return{b:x("aZ<J<f,@>>"),k:x("A"),p:x("P<q>"),P:x("J<f,@>"),f:x("J<@,@>"),N:x("f
 D.l8g=new A.n("Percentagens estimadas sobre os lotes registados; o patrim\xf3nio completo pode ser diferente. N\xe3o \xe9 uma recomenda\xe7\xe3o de compra ou venda.",null,null,null,null,null,null,null,null,null,null)
 D.lbT=new A.n("Conferir posi\xe7\xf5es e cota\xe7\xf5es",null,null,null,null,null,null,null,null,null,null)
 D.lj6=new A.n("N\xe3o foi poss\xedvel confirmar a concentra\xe7\xe3o. Atualize para tentar novamente.",null,null,null,null,null,null,null,null,null,null)})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"mam","ktd",()=>C.a2.$1$1(new B.jTo(),y.P))})()};
-(a=>{a["sJh44EQNqHbUvzW+mXGo6x2IEoA="]=a.current})($__dart_deferred_initializers__);
+x($,"maq","ktg",()=>C.a2.$1$1(new B.jTq(),y.P))})()};
+(a=>{a["NCDdvj6Xkg99LEioN+B6UwYWI5c="]=a.current})($__dart_deferred_initializers__);
