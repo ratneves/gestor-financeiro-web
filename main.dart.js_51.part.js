@@ -1,18 +1,18 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={jA5:function jA5(){}}
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={jC0:function jC0(){}}
 A=c[0]
 C=c[2]
 B=a.updateHolder(c[30],B)
 var z=a.updateTypes([])
-B.jA5.prototype={
-$1(d){return this.bT0(d)},
-bT0(d){var x=0,w=A.m(y.i),v,u,t,s,r
+B.jC0.prototype={
+$1(d){return this.bTw(d)},
+bTw(d){var x=0,w=A.m(y.i),v,u,t,s,r
 var $async$$1=A.i(function(e,f){if(e===1)return A.j(f,w)
 for(;;)switch(x){case 0:r=d.p($.aQ(),y.n)
 if(r==null){v=A.I(y.g,y.b)
 x=1
 break}x=3
-return A.e(d.n(0,$.ah(),y.k).H("finlab_settings").aZ(0).O("wallet_id",r.a).kW(),$async$$1)
+return A.e(d.n(0,$.ag(),y.k).H("finlab_settings").aZ(0).O("wallet_id",r.a).kX(),$async$$1)
 case 3:u=f
 t=y.g
 s=y.b
@@ -21,8 +21,8 @@ x=1
 break
 case 1:return A.k(v,w)}})
 return A.l($async$$1,w)},
-$S:101};(function inheritance(){var x=a.inherit
-x(B.jA5,A.mM)})()
-var y={i:A.aB("K<f,@>"),g:A.aB("f"),k:A.aB("ph"),b:A.aB("@"),n:A.aB("hW?")};(function lazyInitializers(){var x=a.lazyFinal
-x($,"m3K","Dl",()=>C.a2.$1$1(new B.jA5(),y.i))})()};
-(a=>{a["8CENaN9Cn55cSDJ7WxhlsHL93/I="]=a.current})($__dart_deferred_initializers__);
+$S:100};(function inheritance(){var x=a.inherit
+x(B.jC0,A.mN)})()
+var y={i:A.aB("J<f,@>"),g:A.aB("f"),k:A.aB("pk"),b:A.aB("@"),n:A.aB("hX?")};(function lazyInitializers(){var x=a.lazyFinal
+x($,"m6h","Dq",()=>C.a2.$1$1(new B.jC0(),y.i))})()};
+(a=>{a["r/dGfWZsSQ6II2pPTnjtzVjQN1U="]=a.current})($__dart_deferred_initializers__);
