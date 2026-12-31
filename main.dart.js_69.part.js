@@ -1,16 +1,16 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,E,B={jUA:function jUA(){},bCN:function bCN(d){this.a=d},dCd:function dCd(d){this.a=d},dCg:function dCg(){},dCf:function dCf(){},dCe:function dCe(d){this.a=d},dCc:function dCc(d){this.a=d}},D
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,E,B={jUB:function jUB(){},bCO:function bCO(d){this.a=d},dCd:function dCd(d){this.a=d},dCg:function dCg(){},dCf:function dCf(){},dCe:function dCe(d){this.a=d},dCc:function dCc(d){this.a=d}},D
 J=c[1]
 A=c[0]
 C=c[2]
 E=c[40]
 B=a.updateHolder(c[19],B)
 D=c[43]
-B.bCN.prototype={
+B.bCO.prototype={
 aj(d,e){var x=null,w=A.at(x,!1,x,x,x,x,x,x,x,x,C.cu,x,x,x,x,new B.dCd(e),x,x,x,x,x,"Atualizar concentra\xe7\xe3o",x)
-return new E.bp("Concentra\xe7\xe3o por ativo","Avisa quando um ativo representa mais de 25 % das posi\xe7\xf5es com lotes registados. Exige pre\xe7os v\xe1lidos na moeda da carteira, com at\xe9 7 dias de antiguidade. N\xe3o inclui ativos sem lotes, dinheiro ou im\xf3veis e n\xe3o executa transa\xe7\xf5es.",A.bm(e.p($.kuy(),y.b),new B.dCe(d),new B.dCf(),new B.dCg(),!1,!0,!1,y.P,y.l),w,x)}}
+return new E.bp("Concentra\xe7\xe3o por ativo","Avisa quando um ativo representa mais de 25 % das posi\xe7\xf5es com lotes registados. Exige pre\xe7os v\xe1lidos na moeda da carteira, com at\xe9 7 dias de antiguidade. N\xe3o inclui ativos sem lotes, dinheiro ou im\xf3veis e n\xe3o executa transa\xe7\xf5es.",A.bm(e.p($.kuz(),y.b),new B.dCe(d),new B.dCf(),new B.dCg(),!1,!0,!1,y.P,y.l),w,x)}}
 var z=a.updateTypes([])
-B.jUA.prototype={
+B.jUB.prototype={
 $1(d){return this.bVr(d)},
 bVr(d){var x=0,w=A.m(y.P),v,u,t,s,r,q,p,o
 var $async$$1=A.i(function(e,f){if(e===1)return A.j(f,w)
@@ -38,7 +38,7 @@ case 1:return A.k(v,w)}})
 return A.l($async$$1,w)},
 $S:103}
 B.dCd.prototype={
-$0(){var x=this.a,w=$.kuy()
+$0(){var x=this.a,w=$.kuz()
 if(x.e==null)A.W(A.ab('Cannot use "ref" after the widget was disposed.'))
 x.gag().a7(w)
 return null},
@@ -69,15 +69,15 @@ $S:101}
 B.dCc.prototype={
 $0(){return A.ao(this.a).a0("/investments/recommendations",null,y.X)},
 $S:0};(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.mN,[B.jUA,B.dCe])
-w(B.bCN,A.BH)
+x(A.mN,[B.jUB,B.dCe])
+w(B.bCO,A.BH)
 x(A.p0,[B.dCd,B.dCg,B.dCc])
 w(B.dCf,A.qQ)})()
-A.pq(b.typeUniverse,JSON.parse('{"bCN":{"U":[],"q":[],"w":[]}}'))
+A.pq(b.typeUniverse,JSON.parse('{"bCO":{"U":[],"q":[],"w":[]}}'))
 var y=(function rtii(){var x=A.aB
-return{b:x("aZ<J<f,@>>"),k:x("A"),p:x("P<q>"),P:x("J<f,@>"),f:x("J<@,@>"),N:x("f"),A:x("pk"),l:x("q"),y:x("Q"),z:x("@"),X:x("as?"),g:x("yj?"),D:x("hZ?")}})();(function constants(){D.boU=new B.bCN(null)
+return{b:x("aZ<J<f,@>>"),k:x("A"),p:x("P<q>"),P:x("J<f,@>"),f:x("J<@,@>"),N:x("f"),A:x("pk"),l:x("q"),y:x("Q"),z:x("@"),X:x("as?"),g:x("yj?"),D:x("hZ?")}})();(function constants(){D.boU=new B.bCO(null)
 D.l94=new A.n("Percentagens estimadas sobre os lotes registados; o patrim\xf3nio completo pode ser diferente. N\xe3o \xe9 uma recomenda\xe7\xe3o de compra ou venda.",null,null,null,null,null,null,null,null,null,null)
 D.lcI=new A.n("Conferir posi\xe7\xf5es e cota\xe7\xf5es",null,null,null,null,null,null,null,null,null,null)
 D.ljW=new A.n("N\xe3o foi poss\xedvel confirmar a concentra\xe7\xe3o. Atualize para tentar novamente.",null,null,null,null,null,null,null,null,null,null)})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"mc3","kuy",()=>C.a2.$1$1(new B.jUA(),y.P))})()};
-(a=>{a["G90g1Swr0swMeQWlnJUmVhxqhjg="]=a.current})($__dart_deferred_initializers__);
+x($,"mc4","kuz",()=>C.a2.$1$1(new B.jUB(),y.P))})()};
+(a=>{a["ETgEXZ5hc3lqY9eq24yZBrY6hXM="]=a.current})($__dart_deferred_initializers__);
