@@ -14,7 +14,7 @@ B.bW.prototype={
 gaJ(d){return this.c+"?tab="+this.d+this.a},
 gaY(d){return this.a}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.bW,D.as)})()
+x(B.bW,D.at)})()
 var y={d:D.aB("P<f>")};(function constants(){var x=a.makeConstList
 A.dex=new B.bW("Rendimento m\xe9dio e previs\xe3o","entradas sal\xe1rio previs\xe3o 3 meses","/finlab",0,C.p,!0)
 A.dd4=new B.bW("Taxa de poupan\xe7a","poupar meta 20 por cento","/finlab",0,C.p,!0)
@@ -135,15 +135,15 @@ A.dcG=new B.bW("Medica\xe7\xe3o do m\xeas","medica\xe7\xe3o gen\xe9rico","/finla
 A.a_E=x(["viaja"],y.d)
 A.dfy=new B.bW("Or\xe7amento de viagem","viagem or\xe7amento moeda","/finlab/vida",2,A.a_E,!1)
 A.ddu=new B.bW("Moedas estrangeiras","c\xe2mbio moeda estrangeira","/finlab/vida",2,A.a_E,!1)
-A.hdH=x(["animais"],y.d)
-A.den=new B.bW("Or\xe7amento dos animais","animais veterin\xe1rio","/finlab/vida",3,A.hdH,!1)
+A.hdI=x(["animais"],y.d)
+A.den=new B.bW("Or\xe7amento dos animais","animais veterin\xe1rio","/finlab/vida",3,A.hdI,!1)
 A.dfH=new B.bW("Calend\xe1rio de presentes","presentes anivers\xe1rios","/finlab/vida",3,C.p,!1)
 A.ddj=new B.bW("Donativos","donativos doa\xe7\xf5es irs","/finlab/vida",3,C.p,!1)
 A.df7=new B.bW("Pens\xe3o do Estado","pens\xe3o seguran\xe7a social reforma","/finlab/vida",4,A.EH,!1)
 A.dez=new B.bW("Cen\xe1rios de reforma","reforma cen\xe1rios","/finlab/vida",4,A.EH,!1)
 A.ddE=new B.bW("Linha da vida financeira","marcos vida casa filhos","/finlab/vida",4,C.p,!1)
-A.hpT=x(["filhos","credito"],y.d)
-A.ddF=new B.bW("Seguro de vida: quanto precisa","seguro vida capital","/finlab/vida",4,A.hpT,!1)
+A.hpU=x(["filhos","credito"],y.d)
+A.ddF=new B.bW("Seguro de vida: quanto precisa","seguro vida capital","/finlab/vida",4,A.hpU,!1)
 A.dd6=new B.bW("Relat\xf3rio \xe0 medida","relat\xf3rio personalizado modelo","/finlab/vida",5,C.p,!1)
 A.dfI=new B.bW("Or\xe7amento base zero","base zero or\xe7amento","/finlab/vida",5,C.p,!1)
 A.ddL=new B.bW("Regra 50/30/20","50 30 20 necessidades desejos","/finlab/vida",5,C.p,!1)
@@ -179,8 +179,8 @@ A.dgk=new B.bW("Calend\xe1rio financeiro","calend\xe1rio vencimentos","/finlab/h
 A.dfE=new B.bW("Mesada com sobra para o cofre","mesada cofre sobra","/finlab/hub",5,A.xa,!1)
 A.ddv=new B.bW("Pessoa de confian\xe7a","acompanhante confian\xe7a alertas","/finlab/hub",5,C.p,!1)
 A.dcK=new B.bW("Resumos por mensagem","resumo semanal mensal","/finlab/hub",6,C.p,!1)
-A.his=x(["credito","casa"],y.d)
-A.der=new B.bW("Relat\xf3rio para o banco","relat\xf3rio banco cr\xe9dito","/finlab/hub",6,A.his,!1)
+A.hit=x(["credito","casa"],y.d)
+A.der=new B.bW("Relat\xf3rio para o banco","relat\xf3rio banco cr\xe9dito","/finlab/hub",6,A.hit,!1)
 A.df9=new B.bW("Invent\xe1rio para o seguro","invent\xe1rio bens seguro","/finlab/hub",6,A.Ep,!1)
 A.dgb=new B.bW("Partilhar um gr\xe1fico","partilhar gr\xe1fico imagem","/finlab/hub",6,C.p,!1)
 A.dfC=new B.bW("Fecho do m\xeas, passo a passo","fecho m\xeas guiado extratos categorias","/finlab/fecho",0,C.p,!0)
@@ -241,8 +241,8 @@ A.dcU=new B.bW("Plano de refor\xe7o quando cai","queda refor\xe7o comprar descid
 A.de6=new B.bW("Custo de oportunidade","oportunidade juros investir","/finlab/mais9",2,C.p,!1)
 A.ddS=new B.bW("Simulador de queda","risco queda recuperar","/finlab/mais9",2,A.kp,!1)
 A.des=new B.bW("Comparar com um \xedndice","\xedndice benchmark comparar","/finlab/mais9",2,A.kp,!1)
-A.hdV=x(["arrenda","casa"],y.d)
-A.dfo=new B.bW("Rentabilidade de im\xf3vel","im\xf3vel arrendado rentabilidade","/finlab/mais9",3,A.hdV,!1)
+A.hdW=x(["arrenda","casa"],y.d)
+A.dfo=new B.bW("Rentabilidade de im\xf3vel","im\xf3vel arrendado rentabilidade","/finlab/mais9",3,A.hdW,!1)
 A.dfU=new B.bW("Obras por fases","obras fases or\xe7amento","/finlab/mais9",3,A.Ep,!1)
 A.deF=new B.bW("Energia por aparelho","energia kwh aparelho custo","/finlab/mais9",3,A.Ep,!1)
 A.dfq=new B.bW("Fim de contratos","contratos fim renovar ofertas","/finlab/mais9",3,C.p,!1)
@@ -279,4 +279,4 @@ A.deu=new B.bW("Reforma ajustada \xe0 infla\xe7\xe3o","reforma infla\xe7\xe3o po
 A.ddK=new B.bW("Procurar em tudo","procurar pesquisa global","/finlab/mais10",3,C.p,!0)
 A.dea=new B.bW("Cart\xf5es do ecr\xe3 inicial","inicial cart\xf5es esconder essencial","/finlab/mais10",4,C.p,!1)
 A.Ej=x([A.dex,A.dd4,A.dfd,A.dfS,A.dep,A.ddy,A.ddh,A.df0,A.dew,A.ddI,A.dgp,A.dfe,A.dcC,A.deS,A.dfY,A.ddV,A.dcV,A.dfx,A.dg0,A.ddU,A.dfN,A.dee,A.dev,A.dfA,A.dfj,A.de8,A.de2,A.dej,A.ded,A.dfW,A.dcy,A.dfm,A.df1,A.de1,A.def,A.dgn,A.dd7,A.dfi,A.ddZ,A.df3,A.dgd,A.dcW,A.df5,A.dcT,A.dcD,A.ddC,A.dd5,A.de0,A.dgf,A.dcI,A.deH,A.dcO,A.dfZ,A.de7,A.dcN,A.deD,A.dfg,A.dfv,A.dei,A.dcz,A.ddb,A.ddt,A.deI,A.dcA,A.ddJ,A.dey,A.dfD,A.deU,A.df4,A.dg_,A.dcH,A.dg8,A.dgo,A.dcY,A.deY,A.dcE,A.dff,A.ddW,A.de4,A.ddl,A.dgc,A.deK,A.deT,A.ddm,A.deh,A.dec,A.dfa,A.dfF,A.dek,A.dfR,A.ddg,A.dg5,A.deo,A.deL,A.dfw,A.de3,A.det,A.ddx,A.df6,A.ddi,A.ddN,A.dd0,A.dcM,A.dcZ,A.ddG,A.dfP,A.dcG,A.dfy,A.ddu,A.den,A.dfH,A.ddj,A.df7,A.dez,A.ddE,A.ddF,A.dd6,A.dfI,A.ddL,A.dfQ,A.dem,A.deZ,A.ddd,A.deA,A.dcL,A.dfO,A.ddq,A.dgl,A.dfl,A.dg4,A.dgg,A.dd9,A.dg6,A.dfG,A.ddB,A.dd3,A.deP,A.deR,A.dd_,A.dft,A.dcP,A.dfs,A.dd1,A.ddA,A.dds,A.dfT,A.deW,A.dgk,A.dfE,A.ddv,A.dcK,A.der,A.df9,A.dgb,A.dfC,A.deb,A.df8,A.dcv,A.deE,A.dfB,A.dfJ,A.deX,A.dg3,A.dfu,A.dcB,A.dfK,A.deq,A.ddp,A.deJ,A.ddo,A.ddT,A.dcQ,A.del,A.df_,A.dd2,A.deO,A.dcJ,A.dfk,A.dfp,A.ddw,A.deG,A.ddz,A.dg1,A.df2,A.dfh,A.de9,A.dfc,A.ddM,A.ddH,A.ddP,A.ddr,A.ddO,A.dde,A.ddD,A.dgh,A.ddc,A.dcX,A.dgi,A.ddk,A.deB,A.ddf,A.dcS,A.dg7,A.ddQ,A.dfV,A.dcR,A.deM,A.dcU,A.de6,A.ddS,A.des,A.dfo,A.dfU,A.deF,A.dfq,A.dfM,A.ddR,A.dfX,A.dfb,A.deg,A.dfz,A.dg2,A.deN,A.dg9,A.dgm,A.ddn,A.dd8,A.dge,A.de_,A.dda,A.deC,A.dcF,A.deQ,A.ddY,A.dgj,A.dfn,A.dfr,A.deV,A.dcx,A.dfL,A.dcw,A.dga,A.de5,A.ddX,A.deu,A.ddK,A.dea],D.aB("P<bW>"))})()};
-(a=>{a["ZBZCpfJHkIOMpVu/lWKZzWAOpcY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["IO5iAPtqc3X4gdzyYmZmYYz76kg="]=a.current})($__dart_deferred_initializers__);

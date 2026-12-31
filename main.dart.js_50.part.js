@@ -1,12 +1,12 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,C={
-L2(d,e,f){var x=0,w=A.m(y.f),v,u,t,s,r,q,p,o,n
-var $async$L2=A.i(function(g,h){if(g===1)return A.j(h,w)
+L3(d,e,f){var x=0,w=A.m(y.f),v,u,t,s,r,q,p,o,n
+var $async$L3=A.i(function(g,h){if(g===1)return A.j(h,w)
 for(;;)switch(x){case 0:n=B.fe(d)
 if(n==null){x=1
-break}u=$.Ds()
+break}u=$.Dt()
 x=3
-return A.e(d.n(0,u.gaK(),y.c),$async$L2)
+return A.e(d.n(0,u.gaK(),y.c),$async$L3)
 case 3:t=h
 s=d.n(0,$.ag(),y.k).H("finlab_settings")
 r=J.x(t)
@@ -19,15 +19,15 @@ if(o==null)o=0
 r=r.h(t,"save_pct")
 if(r==null)r=10
 x=4
-return A.e(s.tA(A.R(["wallet_id",n,"min_balance",q,"tax_reserve_pct",p,"risk_cap",o,"save_pct",r,e,f,"updated_at",new A.A(Date.now(),0,!1).bw().aa()],y.g,y.b)),$async$L2)
+return A.e(s.tA(A.R(["wallet_id",n,"min_balance",q,"tax_reserve_pct",p,"risk_cap",o,"save_pct",r,e,f,"updated_at",new A.A(Date.now(),0,!1).bw().aa()],y.g,y.b)),$async$L3)
 case 4:if(d.e==null)A.W(A.ab('Cannot use "ref" after the widget was disposed.'))
 d.gag().a7(u)
 case 1:return A.k(v,w)}})
-return A.l($async$L2,w)}}
+return A.l($async$L3,w)}}
 J=c[1]
 A=c[0]
 B=c[40]
 C=a.updateHolder(c[28],C)
 var z=a.updateTypes([])
 var y={c:A.aB("O<J<f,@>>"),g:A.aB("f"),k:A.aB("pk"),b:A.aB("@"),f:A.aB("~")}};
-(a=>{a["LyWgRMZofzERX8S+6PXcuFL2HLU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["EGeDMfqXZX9I0vNlzrh5Wmtzt6w="]=a.current})($__dart_deferred_initializers__);
