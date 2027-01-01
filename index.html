@@ -110,11 +110,39 @@
       // visits load the engine, CanvasKit and app code from cache (instant,
       // offline-capable). Flutter's own loader no longer registers it on a
       // first visit, so we do it here — after the first frame, to keep it off
-      // the initial-load critical path. No `?v=` needed: the generated file's
-      // bytes change each build (resource hashes inside), so it self-updates.
+      // the initial-load critical path.
+      //
+      // Atualização automática ao entrar: o service worker do Flutter instala a
+      // versão nova mas fica "à espera" e só assume no reload seguinte — por
+      // isso, após um deploy, o utilizador via a build antiga até recarregar de
+      // novo. Aqui, quando deteta uma versão nova (reg.waiting ou um worker que
+      // acabou de instalar), limpa a Cache Storage e recarrega UMA vez. Só mexe
+      // na Cache Storage (assets); não toca em localStorage/IndexedDB, por isso
+      // a sessão iniciada mantém-se. O guard em sessionStorage evita loops.
       if ('serviceWorker' in navigator) {
+        var freshenAssets = function () {
+          if (sessionStorage.getItem('sw-refreshed')) return;
+          sessionStorage.setItem('sw-refreshed', '1');
+          (window.caches ? caches.keys().then(function (keys) {
+            return Promise.all(keys.map(function (k) { return caches.delete(k); }));
+          }) : Promise.resolve()).catch(function () {}).then(function () {
+            window.location.reload();
+          });
+        };
         window.addEventListener('flutter-first-frame', function () {
-          navigator.serviceWorker.register('flutter_service_worker.js?v=1569362783') /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */.catch(function (e) {
+          navigator.serviceWorker.register('flutter_service_worker.js?v=231806592') /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */.then(function (reg) {
+            reg.update().catch(function () {});
+            if (reg.waiting && navigator.serviceWorker.controller) freshenAssets();
+            reg.addEventListener('updatefound', function () {
+              var nw = reg.installing;
+              if (!nw) return;
+              nw.addEventListener('statechange', function () {
+                if (nw.state === 'installed' && navigator.serviceWorker.controller) {
+                  freshenAssets();
+                }
+              });
+            });
+          }).catch(function (e) {
             console.warn('Service worker registration failed:', e);
           });
         });
